@@ -1,0 +1,2854 @@
+{
+ "meta": {
+  "data_version": "synthetic-placeholder",
+  "match_number": 1
+ },
+ "info": {
+  "match_number": 1,
+  "teams": [
+   "Lahore Qalandars",
+   "Karachi Kings"
+  ],
+  "overs": 20
+ },
+ "innings": [
+  {
+   "team": "Lahore Qalandars",
+   "overs": [
+    {
+     "over": 0,
+     "deliveries": [
+      {
+       "batter": "LQ Keeper 1",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ Keeper 1",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       },
+       "wickets": [
+        {
+         "player_out": "LQ Keeper 1",
+         "kind": "caught"
+        }
+       ]
+      },
+      {
+       "batter": "LQ Batter 1",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "LQ Batter 1",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Batter 1",
+       "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+       },
+       "extras": {
+        "noballs": 1
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Batter 1",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Batter 1",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 1,
+     "deliveries": [
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Batter 1",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Batter 1",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Batter 1",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Batter 1",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Batter 1",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Batter 1",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 2,
+     "deliveries": [
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Batter 1",
+       "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+       },
+       "extras": {
+        "wides": 1
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Batter 1",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Batter 1",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Batter 1",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Batter 1",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ Batter 1",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "LQ Batter 1",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    },
+    {
+     "over": 3,
+     "deliveries": [
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Batter 1",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Batter 1",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Batter 1",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Batter 1",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      },
+      {
+       "batter": "LQ Batter 1",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "LQ Batter 1",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    },
+    {
+     "over": 4,
+     "deliveries": [
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ Batter 1",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Batter 1",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "batter": "LQ Batter 1",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "LQ Batter 1",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       },
+       "wickets": [
+        {
+         "player_out": "LQ Batter 1",
+         "kind": "caught"
+        }
+       ]
+      },
+      {
+       "batter": "LQ Batter 2",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       },
+       "wickets": [
+        {
+         "player_out": "LQ Batter 2",
+         "kind": "caught"
+        }
+       ]
+      },
+      {
+       "batter": "LQ Batter 3",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 5,
+     "deliveries": [
+      {
+       "batter": "LQ Batter 3",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "LQ Batter 3",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 6,
+     "deliveries": [
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Batter 3",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Batter 3",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 7,
+     "deliveries": [
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Batter 3",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    },
+    {
+     "over": 8,
+     "deliveries": [
+      {
+       "batter": "LQ Batter 3",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Batter 3",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 9,
+     "deliveries": [
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 3,
+        "extras": 0,
+        "total": 3
+       }
+      },
+      {
+       "batter": "LQ Batter 3",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ Keeper 2",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "LQ Keeper 2",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       },
+       "wickets": [
+        {
+         "player_out": "LQ Keeper 2",
+         "kind": "caught"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "over": 10,
+     "deliveries": [
+      {
+       "batter": "LQ Batter 3",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Batter 3",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      }
+     ]
+    },
+    {
+     "over": 11,
+     "deliveries": [
+      {
+       "batter": "LQ Batter 3",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      },
+      {
+       "batter": "LQ Batter 3",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 4,
+        "extras": 1,
+        "total": 5
+       },
+       "extras": {
+        "noballs": 1
+       }
+      },
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Batter 3",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 12,
+     "deliveries": [
+      {
+       "batter": "LQ Batter 3",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       },
+       "wickets": [
+        {
+         "player_out": "LQ Batter 3",
+         "kind": "caught"
+        }
+       ]
+      },
+      {
+       "batter": "LQ AllRounder 1",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ AllRounder 1",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      },
+      {
+       "batter": "LQ AllRounder 1",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "LQ AllRounder 1",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ AllRounder 1",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      }
+     ]
+    },
+    {
+     "over": 13,
+     "deliveries": [
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ AllRounder 1",
+       "runs": {
+        "batter": 3,
+        "extras": 0,
+        "total": 3
+       }
+      },
+      {
+       "batter": "LQ AllRounder 1",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ AllRounder 1",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ AllRounder 1",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ AllRounder 1",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ AllRounder 1",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      }
+     ]
+    },
+    {
+     "over": 14,
+     "deliveries": [
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ AllRounder 1",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ AllRounder 1",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ AllRounder 1",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ AllRounder 1",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ AllRounder 1",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ AllRounder 1",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      }
+     ]
+    },
+    {
+     "over": 15,
+     "deliveries": [
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ AllRounder 1",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ AllRounder 1",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "batter": "LQ AllRounder 1",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "LQ AllRounder 1",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       },
+       "wickets": [
+        {
+         "player_out": "LQ AllRounder 1",
+         "kind": "caught"
+        }
+       ]
+      },
+      {
+       "batter": "LQ AllRounder 2",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "batter": "LQ AllRounder 2",
+       "bowler": "KK AllRounder 1",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 16,
+     "deliveries": [
+      {
+       "batter": "LQ AllRounder 2",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ AllRounder 2",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ AllRounder 2",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       },
+       "wickets": [
+        {
+         "player_out": "LQ AllRounder 2",
+         "kind": "caught"
+        }
+       ]
+      },
+      {
+       "batter": "LQ Bowler 1",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Bowler 1",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      },
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK AllRounder 2",
+       "non_striker": "LQ Bowler 1",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      }
+     ]
+    },
+    {
+     "over": 17,
+     "deliveries": [
+      {
+       "batter": "LQ Bowler 1",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+       },
+       "extras": {
+        "wides": 1
+       }
+      },
+      {
+       "batter": "LQ Bowler 1",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Bowler 1",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Bowler 1",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Bowler 1",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Bowler 1",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ Bowler 1",
+       "bowler": "KK AllRounder 3",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    },
+    {
+     "over": 18,
+     "deliveries": [
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Bowler 1",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "LQ Bowler 1",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "batter": "LQ Bowler 1",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "batter": "LQ Bowler 1",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "LQ Bowler 1",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ Bowler 1",
+       "bowler": "KK Bowler 1",
+       "non_striker": "LQ Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    },
+    {
+     "over": 19,
+     "deliveries": [
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ Bowler 1",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ Bowler 1",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ Bowler 1",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "batter": "LQ Batter 4",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ Bowler 1",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       },
+       "wickets": [
+        {
+         "player_out": "LQ Batter 4",
+         "kind": "caught"
+        }
+       ]
+      },
+      {
+       "batter": "LQ Bowler 2",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ Bowler 1",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "LQ Bowler 2",
+       "bowler": "KK Bowler 2",
+       "non_striker": "LQ Bowler 1",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "team": "Karachi Kings",
+   "overs": [
+    {
+     "over": 0,
+     "deliveries": [
+      {
+       "batter": "KK Keeper 1",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Keeper 2",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "batter": "KK Keeper 1",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Keeper 2",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Keeper 2",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Keeper 1",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Keeper 2",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Keeper 1",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Keeper 1",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Keeper 2",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Keeper 2",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Keeper 1",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       },
+       "wickets": [
+        {
+         "player_out": "KK Keeper 2",
+         "kind": "caught"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "over": 1,
+     "deliveries": [
+      {
+       "batter": "KK Keeper 1",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 1",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Keeper 1",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 1",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 1",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Keeper 1",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Keeper 1",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 1",
+       "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+       },
+       "extras": {
+        "wides": 1
+       }
+      },
+      {
+       "batter": "KK Keeper 1",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 1",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Keeper 1",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 1",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 1",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Keeper 1",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      }
+     ]
+    },
+    {
+     "over": 2,
+     "deliveries": [
+      {
+       "batter": "KK Keeper 1",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 1",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Keeper 1",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 1",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      },
+      {
+       "batter": "KK Keeper 1",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 1",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Keeper 1",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 1",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 1",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Keeper 1",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Keeper 1",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 1",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 3,
+     "deliveries": [
+      {
+       "batter": "KK Keeper 1",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Batter 1",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 1",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Keeper 1",
+       "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+       },
+       "extras": {
+        "wides": 1
+       }
+      },
+      {
+       "batter": "KK Batter 1",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Keeper 1",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       },
+       "wickets": [
+        {
+         "player_out": "KK Batter 1",
+         "kind": "caught"
+        }
+       ]
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Keeper 1",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Keeper 1",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Keeper 1",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Keeper 1",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      }
+     ]
+    },
+    {
+     "over": 4,
+     "deliveries": [
+      {
+       "batter": "KK Keeper 1",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Keeper 1",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Keeper 1",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Keeper 1",
+       "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+       },
+       "extras": {
+        "wides": 1
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Keeper 1",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Keeper 1",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Keeper 1",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      }
+     ]
+    },
+    {
+     "over": 5,
+     "deliveries": [
+      {
+       "batter": "KK Keeper 1",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "KK Keeper 1",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       },
+       "wickets": [
+        {
+         "player_out": "KK Keeper 1",
+         "kind": "caught"
+        }
+       ]
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      }
+     ]
+    },
+    {
+     "over": 6,
+     "deliveries": [
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+       },
+       "extras": {
+        "wides": 1
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 7,
+     "deliveries": [
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+       },
+       "extras": {
+        "wides": 1
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      }
+     ]
+    },
+    {
+     "over": 8,
+     "deliveries": [
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 9,
+     "deliveries": [
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      }
+     ]
+    },
+    {
+     "over": 10,
+     "deliveries": [
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+       },
+       "extras": {
+        "wides": 1
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    },
+    {
+     "over": 11,
+     "deliveries": [
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 2",
+       "runs": {
+        "batter": 3,
+        "extras": 0,
+        "total": 3
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 2",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       },
+       "wickets": [
+        {
+         "player_out": "KK Batter 2",
+         "kind": "caught"
+        }
+       ]
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 12,
+     "deliveries": [
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 4",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    },
+    {
+     "over": 13,
+     "deliveries": [
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Batter 4",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+       },
+       "extras": {
+        "wides": 1
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      }
+     ]
+    },
+    {
+     "over": 14,
+     "deliveries": [
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Batter 4",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Batter 4",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Batter 4",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      }
+     ]
+    },
+    {
+     "over": 15,
+     "deliveries": [
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+       },
+       "extras": {
+        "wides": 1
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 1",
+       "non_striker": "KK Batter 4",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 16,
+     "deliveries": [
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 4",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ AllRounder 2",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 17,
+     "deliveries": [
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 4",
+       "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ AllRounder 3",
+       "non_striker": "KK Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      }
+     ]
+    },
+    {
+     "over": 18,
+     "deliveries": [
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Batter 4",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Batter 4",
+       "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Batter 4",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ Bowler 1",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    },
+    {
+     "over": 19,
+     "deliveries": [
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+       }
+      },
+      {
+       "batter": "KK Batter 4",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Batter 3",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Batter 4",
+       "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+       }
+      },
+      {
+       "batter": "KK Batter 3",
+       "bowler": "LQ Bowler 2",
+       "non_striker": "KK Batter 4",
+       "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

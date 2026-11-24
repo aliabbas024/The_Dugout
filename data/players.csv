@@ -1,0 +1,143 @@
+player_id,name,role,franchise,credits
+P001,LQ Keeper 1,WK,Lahore Qalandars,7.0
+P002,LQ Keeper 2,WK,Lahore Qalandars,8.0
+P003,LQ Batter 1,BAT,Lahore Qalandars,9.0
+P004,LQ Batter 2,BAT,Lahore Qalandars,10.5
+P005,LQ Batter 3,BAT,Lahore Qalandars,7.5
+P006,LQ Batter 4,BAT,Lahore Qalandars,8.0
+P007,LQ Batter 5,BAT,Lahore Qalandars,9.5
+P008,LQ Batter 6,BAT,Lahore Qalandars,9.0
+P009,LQ AllRounder 1,AR,Lahore Qalandars,9.5
+P010,LQ AllRounder 2,AR,Lahore Qalandars,9.0
+P011,LQ AllRounder 3,AR,Lahore Qalandars,9.5
+P012,LQ Bowler 1,BOWL,Lahore Qalandars,9.0
+P013,LQ Bowler 2,BOWL,Lahore Qalandars,9.0
+P014,LQ Bowler 3,BOWL,Lahore Qalandars,8.5
+P015,LQ Bowler 4,BOWL,Lahore Qalandars,7.5
+P016,LQ Bowler 5,BOWL,Lahore Qalandars,8.5
+P017,LQ Bowler 6,BOWL,Lahore Qalandars,7.0
+P018,LQ Bowler 7,BOWL,Lahore Qalandars,9.5
+P019,KK Keeper 1,WK,Karachi Kings,8.0
+P020,KK Keeper 2,WK,Karachi Kings,9.0
+P021,KK Batter 1,BAT,Karachi Kings,9.5
+P022,KK Batter 2,BAT,Karachi Kings,9.5
+P023,KK Batter 3,BAT,Karachi Kings,8.0
+P024,KK Batter 4,BAT,Karachi Kings,8.0
+P025,KK Batter 5,BAT,Karachi Kings,11.0
+P026,KK Batter 6,BAT,Karachi Kings,10.5
+P027,KK AllRounder 1,AR,Karachi Kings,10.0
+P028,KK AllRounder 2,AR,Karachi Kings,10.5
+P029,KK AllRounder 3,AR,Karachi Kings,9.0
+P030,KK Bowler 1,BOWL,Karachi Kings,7.0
+P031,KK Bowler 2,BOWL,Karachi Kings,7.5
+P032,KK Bowler 3,BOWL,Karachi Kings,8.5
+P033,KK Bowler 4,BOWL,Karachi Kings,7.5
+P034,KK Bowler 5,BOWL,Karachi Kings,8.0
+P035,KK Bowler 6,BOWL,Karachi Kings,9.5
+P036,KK Bowler 7,BOWL,Karachi Kings,9.0
+P037,IU Keeper 1,WK,Islamabad United,8.0
+P038,IU Keeper 2,WK,Islamabad United,6.5
+P039,IU Batter 1,BAT,Islamabad United,10.0
+P040,IU Batter 2,BAT,Islamabad United,8.5
+P041,IU Batter 3,BAT,Islamabad United,8.5
+P042,IU Batter 4,BAT,Islamabad United,8.5
+P043,IU Batter 5,BAT,Islamabad United,9.5
+P044,IU Batter 6,BAT,Islamabad United,9.0
+P045,IU AllRounder 1,AR,Islamabad United,7.5
+P046,IU AllRounder 2,AR,Islamabad United,9.0
+P047,IU AllRounder 3,AR,Islamabad United,9.5
+P048,IU Bowler 1,BOWL,Islamabad United,8.5
+P049,IU Bowler 2,BOWL,Islamabad United,8.0
+P050,IU Bowler 3,BOWL,Islamabad United,9.5
+P051,IU Bowler 4,BOWL,Islamabad United,7.5
+P052,IU Bowler 5,BOWL,Islamabad United,8.0
+P053,IU Bowler 6,BOWL,Islamabad United,9.5
+P054,IU Bowler 7,BOWL,Islamabad United,8.0
+P055,MS Keeper 1,WK,Multan Sultans,8.0
+P056,MS Keeper 2,WK,Multan Sultans,6.5
+P057,MS Batter 1,BAT,Multan Sultans,8.0
+P058,MS Batter 2,BAT,Multan Sultans,7.5
+P059,MS Batter 3,BAT,Multan Sultans,7.0
+P060,MS Batter 4,BAT,Multan Sultans,10.0
+P061,MS Batter 5,BAT,Multan Sultans,10.5
+P062,MS Batter 6,BAT,Multan Sultans,7.5
+P063,MS AllRounder 1,AR,Multan Sultans,9.0
+P064,MS AllRounder 2,AR,Multan Sultans,8.5
+P065,MS AllRounder 3,AR,Multan Sultans,8.5
+P066,MS Bowler 1,BOWL,Multan Sultans,7.5
+P067,MS Bowler 2,BOWL,Multan Sultans,9.5
+P068,MS Bowler 3,BOWL,Multan Sultans,8.5
+P069,MS Bowler 4,BOWL,Multan Sultans,8.0
+P070,MS Bowler 5,BOWL,Multan Sultans,8.0
+P071,MS Bowler 6,BOWL,Multan Sultans,10.0
+P072,MS Bowler 7,BOWL,Multan Sultans,10.0
+P073,PZ Keeper 1,WK,Peshawar Zalmi,8.0
+P074,PZ Keeper 2,WK,Peshawar Zalmi,8.0
+P075,PZ Batter 1,BAT,Peshawar Zalmi,9.5
+P076,PZ Batter 2,BAT,Peshawar Zalmi,8.0
+P077,PZ Batter 3,BAT,Peshawar Zalmi,10.0
+P078,PZ Batter 4,BAT,Peshawar Zalmi,9.0
+P079,PZ Batter 5,BAT,Peshawar Zalmi,9.0
+P080,PZ Batter 6,BAT,Peshawar Zalmi,10.5
+P081,PZ AllRounder 1,AR,Peshawar Zalmi,8.5
+P082,PZ AllRounder 2,AR,Peshawar Zalmi,8.0
+P083,PZ AllRounder 3,AR,Peshawar Zalmi,8.0
+P084,PZ Bowler 1,BOWL,Peshawar Zalmi,6.5
+P085,PZ Bowler 2,BOWL,Peshawar Zalmi,9.0
+P086,PZ Bowler 3,BOWL,Peshawar Zalmi,8.5
+P087,PZ Bowler 4,BOWL,Peshawar Zalmi,8.0
+P088,PZ Bowler 5,BOWL,Peshawar Zalmi,8.5
+P089,PZ Bowler 6,BOWL,Peshawar Zalmi,8.0
+P090,PZ Bowler 7,BOWL,Peshawar Zalmi,9.5
+P091,QG Keeper 1,WK,Quetta Gladiators,7.5
+P092,QG Keeper 2,WK,Quetta Gladiators,8.0
+P093,QG Batter 1,BAT,Quetta Gladiators,9.0
+P094,QG Batter 2,BAT,Quetta Gladiators,10.5
+P095,QG Batter 3,BAT,Quetta Gladiators,10.0
+P096,QG Batter 4,BAT,Quetta Gladiators,9.0
+P097,QG Batter 5,BAT,Quetta Gladiators,10.5
+P098,QG Batter 6,BAT,Quetta Gladiators,10.5
+P099,QG AllRounder 1,AR,Quetta Gladiators,8.0
+P100,QG AllRounder 2,AR,Quetta Gladiators,10.0
+P101,QG AllRounder 3,AR,Quetta Gladiators,7.5
+P102,QG Bowler 1,BOWL,Quetta Gladiators,9.0
+P103,QG Bowler 2,BOWL,Quetta Gladiators,9.0
+P104,QG Bowler 3,BOWL,Quetta Gladiators,8.5
+P105,QG Bowler 4,BOWL,Quetta Gladiators,8.0
+P106,QG Bowler 5,BOWL,Quetta Gladiators,10.0
+P107,QG Bowler 6,BOWL,Quetta Gladiators,10.0
+P108,QG Bowler 7,BOWL,Quetta Gladiators,9.5
+P109,HK Keeper 1,WK,Hyderabad Kingsmen,8.0
+P110,HK Keeper 2,WK,Hyderabad Kingsmen,6.5
+P111,HK Batter 1,BAT,Hyderabad Kingsmen,8.0
+P112,HK Batter 2,BAT,Hyderabad Kingsmen,9.0
+P113,HK Batter 3,BAT,Hyderabad Kingsmen,7.5
+P114,HK Batter 4,BAT,Hyderabad Kingsmen,10.0
+P115,HK Batter 5,BAT,Hyderabad Kingsmen,8.5
+P116,HK Batter 6,BAT,Hyderabad Kingsmen,9.0
+P117,HK AllRounder 1,AR,Hyderabad Kingsmen,7.0
+P118,HK AllRounder 2,AR,Hyderabad Kingsmen,7.0
+P119,HK Bowler 1,BOWL,Hyderabad Kingsmen,8.5
+P120,HK Bowler 2,BOWL,Hyderabad Kingsmen,10.0
+P121,HK Bowler 3,BOWL,Hyderabad Kingsmen,7.0
+P122,HK Bowler 4,BOWL,Hyderabad Kingsmen,9.5
+P123,HK Bowler 5,BOWL,Hyderabad Kingsmen,7.5
+P124,HK Bowler 6,BOWL,Hyderabad Kingsmen,8.5
+P125,HK Bowler 7,BOWL,Hyderabad Kingsmen,9.0
+P126,HK Bowler 8,BOWL,Hyderabad Kingsmen,10.0
+P127,RP Keeper 1,WK,Rawalpindiz,8.5
+P128,RP Batter 1,BAT,Rawalpindiz,9.5
+P129,RP Batter 2,BAT,Rawalpindiz,7.5
+P130,RP Batter 3,BAT,Rawalpindiz,8.5
+P131,RP Batter 4,BAT,Rawalpindiz,9.5
+P132,RP Batter 5,BAT,Rawalpindiz,10.0
+P133,RP AllRounder 1,AR,Rawalpindiz,10.5
+P134,RP AllRounder 2,AR,Rawalpindiz,8.5
+P135,RP Bowler 1,BOWL,Rawalpindiz,9.0
+P136,RP Bowler 2,BOWL,Rawalpindiz,7.0
+P137,RP Bowler 3,BOWL,Rawalpindiz,7.5
+P138,RP Bowler 4,BOWL,Rawalpindiz,8.5
+P139,RP Bowler 5,BOWL,Rawalpindiz,10.0
+P140,RP Bowler 6,BOWL,Rawalpindiz,9.5
+P141,RP Bowler 7,BOWL,Rawalpindiz,8.5
+P142,RP Bowler 8,BOWL,Rawalpindiz,7.0
