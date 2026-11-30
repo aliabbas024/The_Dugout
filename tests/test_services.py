@@ -7,7 +7,7 @@ from ali_dugout.errors import (
     PlayerNotFoundError,
     TeamNotFoundError,
 )
-from ali_dugout.loader import DATA_DIR, load_players, load_teams_json
+from ali_dugout.loader import DATA_DIR, load_players, load_teams_csv, load_teams_json
 
 PLAYERS = load_players()
 
@@ -15,7 +15,8 @@ PLAYERS = load_players()
 class RegistryTests(unittest.TestCase):
     def setUp(self):
         self.good = load_teams_json(DATA_DIR / "good_teams.json", PLAYERS)
-        self.bad = load_teams_json(DATA_DIR / "bad_teams.json", PLAYERS)
+        # sample_teams.csv: two legal teams, then four illegal ones
+        self.bad = load_teams_csv(DATA_DIR / "sample_teams.csv", PLAYERS)[2:]
 
     def test_ids_count_up_from_one(self):
         reg = services.TeamRegistry()

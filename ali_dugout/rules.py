@@ -2,7 +2,7 @@
 (an empty list means the rule passes). Nothing here raises, so every problem can be reported at once.
 
 Deliverable 1 rules written by me (beyond the four from class):
-    check_duplicate_players, check_captain_vice_distinct, check_captains_in_team,
+    check_no_duplicates (B1), check_captain_vice_distinct, check_captains_in_team,
     and the registry-level unique team name rule in services.py.
 """
 
@@ -62,9 +62,22 @@ def check_captains(team):
 # --- rules I added for Deliverable 1 ---------------------------------------------------------
 
 
-def check_duplicate_players(team):
-    ids = Counter(player.player_id for player in team.players)
-    return [f"Player {pid} appears {n} times" for pid, n in sorted(ids.items()) if n > 1]
+def check_no_duplicates(team):
+    """Deliverable 1, B1: the same player may not be picked twice.
+
+    One message per repeated player, naming them.
+    """
+    picked = Counter(player.player_id for player in team.players)
+    names = {player.player_id: player.name for player in team.players}
+    return [
+        f"{names[pid]} ({pid}) is picked {times} times"
+        for pid, times in sorted(picked.items())
+        if times > 1
+    ]
+
+
+# The name this rule had before Deliverable 1 gave it one.
+check_duplicate_players = check_no_duplicates
 
 
 def check_captain_vice_distinct(team):
@@ -84,7 +97,7 @@ def check_captains_in_team(team):
     member_ids = {player.player_id for player in team.players}
     for label, player in (("Captain", team.captain), ("Vice-captain", team.vice_captain)):
         if player is not None and player.player_id not in member_ids:
-            errors.append(f"{label} {player.player_id} is not one of the team's players")
+            errors.append(f"{label} {player.name} ({player.player_id}) is not one of the team's players")
     return errors
 
 
@@ -95,7 +108,7 @@ RULES = {
     "franchise_limit": check_franchise_limit,
     "roles": check_roles,
     "captains": check_captains,
-    "duplicate_players": check_duplicate_players,
+    "duplicate_players": check_no_duplicates,
     "captain_vice_distinct": check_captain_vice_distinct,
     "captains_in_team": check_captains_in_team,
 }

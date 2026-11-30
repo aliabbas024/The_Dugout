@@ -1,7 +1,8 @@
+import json
 import unittest
 
 from ali_dugout.errors import DataLoadError, InvalidTeamError, PlayerNotFoundError
-from ali_dugout.loader import DATA_DIR, load_players, load_teams_csv, load_teams_json
+from ali_dugout.loader import DATA_DIR, load_players, load_team, load_teams_csv, load_teams_json
 from ali_dugout.models import FantasyTeam, Player
 from ali_dugout.rules import broken_rule_names
 
@@ -73,22 +74,77 @@ class RuleTests(unittest.TestCase):
             self.assertEqual(team.check_rules(), [], team.team_name)
             team.validate()  # must not raise
 
-    def test_bad_teams_break_different_rules(self):
-        over, no_keeper = load_teams_json(DATA_DIR / "bad_teams.json", PLAYERS)
-        self.assertEqual(broken_rule_names(over), {"budget"})
-        self.assertEqual(broken_rule_names(no_keeper), {"roles"})
-        with self.assertRaises(InvalidTeamError) as ctx:
-            over.validate()
-        self.assertTrue(ctx.exception.problems)
+    def test_bad_teams_each_break_a_different_rule(self):
+        expected = {
+            "Over the Moon": {"budget"},
+            "Twelfth Man": {"player_count"},
+            "Three Gloves": {"roles"},
+            "Pindi Boys": {"franchise_limit"},
+            "Absent Skipper": {"captains_in_team"},
+        }
+        with open(DATA_DIR / "bad_teams.json", encoding="utf-8") as f:
+            entries = {entry["team_name"]: entry for entry in json.load(f)}
+        for name, rules_broken in expected.items():
+            team = FantasyTeam.from_dict(entries[name], PLAYERS)
+            self.assertEqual(broken_rule_names(team), rules_broken, name)
+            with self.assertRaises(InvalidTeamError) as ctx:
+                team.validate()
+            self.assertTrue(ctx.exception.problems)
+        # The sixth names a player who does not exist
+        with self.assertRaises(PlayerNotFoundError):
+            FantasyTeam.from_dict(entries["Ghost Player"], PLAYERS)
 
-    def test_sample_teams_two_legal_four_illegal(self):
+    def test_bad_teams_csv_matches_the_json(self):
+        with self.assertRaises(PlayerNotFoundError):  # Ghost Player again
+            load_teams_csv(DATA_DIR / "bad_teams.csv", PLAYERS)
+
+    def test_sample_teams_two_legal_six_illegal(self):
+        # The six class teams plus my two Deliverable 1 test teams (B2).
         teams = load_teams_csv(DATA_DIR / "sample_teams.csv", PLAYERS)
         legal = [t for t in teams if not t.check_rules()]
-        self.assertEqual(len(teams), 6)
-        self.assertEqual(len(legal), 2)
+        self.assertEqual(len(teams), 8)
+        self.assertEqual([t.team_name for t in legal], ["Lahore Lions", "Gully Strikers"])
         names = {t.team_name: broken_rule_names(t) for t in teams}
-        self.assertEqual(names["Stack United"], {"franchise_limit"})
-        self.assertEqual(names["Twin Towers"], {"duplicate_players"})
+        self.assertEqual(names["Big Spenders"], {"budget"})
+        self.assertEqual(names["Qalandar Fans"], {"franchise_limit"})
+        self.assertEqual(names["Ten Men"], {"player_count", "captains_in_team"})
+        self.assertEqual(names["Double Booked"], {"duplicate_players"})
+        self.assertEqual(names["No Gloves"], {"roles"})
+
+    def test_duplicate_rule_names_the_player(self):
+        team = {t.team_name: t for t in load_teams_csv(DATA_DIR / "sample_teams.csv", PLAYERS)}
+        from ali_dugout.rules import check_no_duplicates
+        self.assertEqual(check_no_duplicates(team["Double Booked"]), ["Hunain Shah (P015) is picked 2 times"])
+        self.assertEqual(check_no_duplicates(team["Lahore Lions"]), [])
+
+    def test_my_team_is_legal_with_one_credit_left(self):
+        mine = load_team(DATA_DIR / "my_team.csv", PLAYERS)
+        self.assertEqual((mine.team_name, mine.check_rules(), mine.remaining_credits()), ("Ali XI", [], 1.0))
+
+    def test_league_ranks_and_filters(self):
+        from ali_dugout.models import League
+        league = League("Test")
+        for team in load_teams_csv(DATA_DIR / "sample_teams.csv", PLAYERS):
+            league.add_team(team)
+        cheapest_first = [t.total_credits() for t in league.rank_teams()]
+        self.assertEqual(cheapest_first, sorted(cheapest_first))
+        self.assertEqual(league.rank_teams(reverse=True)[0].team_name, "Big Spenders")
+        self.assertEqual(len(league.legal_teams()), 2)
+        self.assertEqual(league.find_team("Ayesha").team_name, "Lahore Lions")
+        self.assertIsNone(league.find_team("Nobody"))
+
+    def test_validate_names_the_team(self):
+        big = load_teams_csv(DATA_DIR / "sample_teams.csv", PLAYERS)[2]
+        with self.assertRaises(InvalidTeamError) as ctx:
+            big.validate()
+        self.assertEqual(ctx.exception.team_name, "Big Spenders")
+        self.assertTrue(str(ctx.exception).startswith("Big Spenders is not a legal team: "))
+        self.assertEqual(ctx.exception.worst_problem(), ctx.exception.problems[0])
+
+    def test_course_csv_layout_loads_captains(self):
+        lions = load_team(DATA_DIR / "class_teams.csv", PLAYERS)
+        self.assertEqual(lions.team_name, "Lahore Lions")
+        self.assertEqual((lions.captain.player_id, lions.vice_captain.player_id), ("P089", "P068"))
 
     def test_wrong_size(self):
         team = FantasyTeam("Short", "O")

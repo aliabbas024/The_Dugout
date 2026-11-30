@@ -1,7 +1,8 @@
 """Business logic for the API, kept free of FastAPI so it can be tested on its own."""
 
 from .constants import MAX_CREDITS, VALID_ROLES
-from .errors import DuplicateTeamError, PlayerNotFoundError, TeamNotFoundError
+from .errors import DuplicateTeamError, TeamNotFoundError
+from .models import find_player as models_find_player
 
 
 class TeamRegistry:
@@ -41,24 +42,45 @@ class TeamRegistry:
 
 
 def find_player(players_by_id, player_id):
-    try:
-        return players_by_id[player_id]
-    except KeyError:
-        raise PlayerNotFoundError(f"Player {player_id} not found") from None
+    """Same lookup as models.find_player, but forgiving about case: p089 finds P089.
+
+    The API uses this for GET /players/{id}, where being forgiving costs nothing. Team
+    registration stays strict (models.find_player), because a team file should hold real IDs.
+    """
+    return models_find_player(players_by_id, player_id.strip().upper())
 
 
-def filter_players(players_by_id, role=None, franchise=None):
-    """Optional filters; role and franchise are matched case-insensitively."""
+def filter_players(players_by_id, role=None, franchise=None, max_credits=None):
+    """Optional filters, all combined with AND.
+
+    role is one role or a list of roles (?role=BAT&role=AR), matched case-insensitively.
+    franchise is matched case-insensitively. max_credits keeps players costing no more.
+    """
     found = list(players_by_id.values())
-    if role is not None:
-        role = role.strip().upper()
-        if role not in VALID_ROLES:
-            raise ValueError(f"Unknown role '{role}'. Use one of: {', '.join(VALID_ROLES)}")
-        found = [p for p in found if p.role == role]
+    if role:
+        wanted_roles = [role] if isinstance(role, str) else list(role)
+        wanted_roles = {r.strip().upper() for r in wanted_roles}
+        unknown = sorted(wanted_roles - set(VALID_ROLES))
+        if unknown:
+            raise ValueError(f"Unknown role '{unknown[0]}'. Use one of: {', '.join(VALID_ROLES)}")
+        found = [p for p in found if p.role in wanted_roles]
     if franchise is not None:
         wanted = franchise.strip().lower()
         found = [p for p in found if p.franchise.lower() == wanted]
+    if max_credits is not None:
+        found = [p for p in found if p.credits <= max_credits]
     return found
+
+
+def cheapest(players_by_id, role):
+    """The cheapest player of one role (Lab 3, try it yourself). Ties go to the lowest ID."""
+    candidates = filter_players(players_by_id, role=role)
+    return min(candidates, key=lambda p: (p.credits, p.player_id))
+
+
+def most_expensive(players_by_id, how_many=5):
+    """The how_many most expensive players, most expensive first (Lab 3)."""
+    return sorted(players_by_id.values(), key=lambda p: p.credits, reverse=True)[:how_many]
 
 
 def franchise_summary(players_by_id):

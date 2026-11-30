@@ -1,143 +1,143 @@
-player_id,name,role,franchise,credits
-P001,LQ Keeper 1,WK,Lahore Qalandars,7.0
-P002,LQ Keeper 2,WK,Lahore Qalandars,8.0
-P003,LQ Batter 1,BAT,Lahore Qalandars,9.0
-P004,LQ Batter 2,BAT,Lahore Qalandars,10.5
-P005,LQ Batter 3,BAT,Lahore Qalandars,7.5
-P006,LQ Batter 4,BAT,Lahore Qalandars,8.0
-P007,LQ Batter 5,BAT,Lahore Qalandars,9.5
-P008,LQ Batter 6,BAT,Lahore Qalandars,9.0
-P009,LQ AllRounder 1,AR,Lahore Qalandars,9.5
-P010,LQ AllRounder 2,AR,Lahore Qalandars,9.0
-P011,LQ AllRounder 3,AR,Lahore Qalandars,9.5
-P012,LQ Bowler 1,BOWL,Lahore Qalandars,9.0
-P013,LQ Bowler 2,BOWL,Lahore Qalandars,9.0
-P014,LQ Bowler 3,BOWL,Lahore Qalandars,8.5
-P015,LQ Bowler 4,BOWL,Lahore Qalandars,7.5
-P016,LQ Bowler 5,BOWL,Lahore Qalandars,8.5
-P017,LQ Bowler 6,BOWL,Lahore Qalandars,7.0
-P018,LQ Bowler 7,BOWL,Lahore Qalandars,9.5
-P019,KK Keeper 1,WK,Karachi Kings,8.0
-P020,KK Keeper 2,WK,Karachi Kings,9.0
-P021,KK Batter 1,BAT,Karachi Kings,9.5
-P022,KK Batter 2,BAT,Karachi Kings,9.5
-P023,KK Batter 3,BAT,Karachi Kings,8.0
-P024,KK Batter 4,BAT,Karachi Kings,8.0
-P025,KK Batter 5,BAT,Karachi Kings,11.0
-P026,KK Batter 6,BAT,Karachi Kings,10.5
-P027,KK AllRounder 1,AR,Karachi Kings,10.0
-P028,KK AllRounder 2,AR,Karachi Kings,10.5
-P029,KK AllRounder 3,AR,Karachi Kings,9.0
-P030,KK Bowler 1,BOWL,Karachi Kings,7.0
-P031,KK Bowler 2,BOWL,Karachi Kings,7.5
-P032,KK Bowler 3,BOWL,Karachi Kings,8.5
-P033,KK Bowler 4,BOWL,Karachi Kings,7.5
-P034,KK Bowler 5,BOWL,Karachi Kings,8.0
-P035,KK Bowler 6,BOWL,Karachi Kings,9.5
-P036,KK Bowler 7,BOWL,Karachi Kings,9.0
-P037,IU Keeper 1,WK,Islamabad United,8.0
-P038,IU Keeper 2,WK,Islamabad United,6.5
-P039,IU Batter 1,BAT,Islamabad United,10.0
-P040,IU Batter 2,BAT,Islamabad United,8.5
-P041,IU Batter 3,BAT,Islamabad United,8.5
-P042,IU Batter 4,BAT,Islamabad United,8.5
-P043,IU Batter 5,BAT,Islamabad United,9.5
-P044,IU Batter 6,BAT,Islamabad United,9.0
-P045,IU AllRounder 1,AR,Islamabad United,7.5
-P046,IU AllRounder 2,AR,Islamabad United,9.0
-P047,IU AllRounder 3,AR,Islamabad United,9.5
-P048,IU Bowler 1,BOWL,Islamabad United,8.5
-P049,IU Bowler 2,BOWL,Islamabad United,8.0
-P050,IU Bowler 3,BOWL,Islamabad United,9.5
-P051,IU Bowler 4,BOWL,Islamabad United,7.5
-P052,IU Bowler 5,BOWL,Islamabad United,8.0
-P053,IU Bowler 6,BOWL,Islamabad United,9.5
-P054,IU Bowler 7,BOWL,Islamabad United,8.0
-P055,MS Keeper 1,WK,Multan Sultans,8.0
-P056,MS Keeper 2,WK,Multan Sultans,6.5
-P057,MS Batter 1,BAT,Multan Sultans,8.0
-P058,MS Batter 2,BAT,Multan Sultans,7.5
-P059,MS Batter 3,BAT,Multan Sultans,7.0
-P060,MS Batter 4,BAT,Multan Sultans,10.0
-P061,MS Batter 5,BAT,Multan Sultans,10.5
-P062,MS Batter 6,BAT,Multan Sultans,7.5
-P063,MS AllRounder 1,AR,Multan Sultans,9.0
-P064,MS AllRounder 2,AR,Multan Sultans,8.5
-P065,MS AllRounder 3,AR,Multan Sultans,8.5
-P066,MS Bowler 1,BOWL,Multan Sultans,7.5
-P067,MS Bowler 2,BOWL,Multan Sultans,9.5
-P068,MS Bowler 3,BOWL,Multan Sultans,8.5
-P069,MS Bowler 4,BOWL,Multan Sultans,8.0
-P070,MS Bowler 5,BOWL,Multan Sultans,8.0
-P071,MS Bowler 6,BOWL,Multan Sultans,10.0
-P072,MS Bowler 7,BOWL,Multan Sultans,10.0
-P073,PZ Keeper 1,WK,Peshawar Zalmi,8.0
-P074,PZ Keeper 2,WK,Peshawar Zalmi,8.0
-P075,PZ Batter 1,BAT,Peshawar Zalmi,9.5
-P076,PZ Batter 2,BAT,Peshawar Zalmi,8.0
-P077,PZ Batter 3,BAT,Peshawar Zalmi,10.0
-P078,PZ Batter 4,BAT,Peshawar Zalmi,9.0
-P079,PZ Batter 5,BAT,Peshawar Zalmi,9.0
-P080,PZ Batter 6,BAT,Peshawar Zalmi,10.5
-P081,PZ AllRounder 1,AR,Peshawar Zalmi,8.5
-P082,PZ AllRounder 2,AR,Peshawar Zalmi,8.0
-P083,PZ AllRounder 3,AR,Peshawar Zalmi,8.0
-P084,PZ Bowler 1,BOWL,Peshawar Zalmi,6.5
-P085,PZ Bowler 2,BOWL,Peshawar Zalmi,9.0
-P086,PZ Bowler 3,BOWL,Peshawar Zalmi,8.5
-P087,PZ Bowler 4,BOWL,Peshawar Zalmi,8.0
-P088,PZ Bowler 5,BOWL,Peshawar Zalmi,8.5
-P089,PZ Bowler 6,BOWL,Peshawar Zalmi,8.0
-P090,PZ Bowler 7,BOWL,Peshawar Zalmi,9.5
-P091,QG Keeper 1,WK,Quetta Gladiators,7.5
-P092,QG Keeper 2,WK,Quetta Gladiators,8.0
-P093,QG Batter 1,BAT,Quetta Gladiators,9.0
-P094,QG Batter 2,BAT,Quetta Gladiators,10.5
-P095,QG Batter 3,BAT,Quetta Gladiators,10.0
-P096,QG Batter 4,BAT,Quetta Gladiators,9.0
-P097,QG Batter 5,BAT,Quetta Gladiators,10.5
-P098,QG Batter 6,BAT,Quetta Gladiators,10.5
-P099,QG AllRounder 1,AR,Quetta Gladiators,8.0
-P100,QG AllRounder 2,AR,Quetta Gladiators,10.0
-P101,QG AllRounder 3,AR,Quetta Gladiators,7.5
-P102,QG Bowler 1,BOWL,Quetta Gladiators,9.0
-P103,QG Bowler 2,BOWL,Quetta Gladiators,9.0
-P104,QG Bowler 3,BOWL,Quetta Gladiators,8.5
-P105,QG Bowler 4,BOWL,Quetta Gladiators,8.0
-P106,QG Bowler 5,BOWL,Quetta Gladiators,10.0
-P107,QG Bowler 6,BOWL,Quetta Gladiators,10.0
-P108,QG Bowler 7,BOWL,Quetta Gladiators,9.5
-P109,HK Keeper 1,WK,Hyderabad Kingsmen,8.0
-P110,HK Keeper 2,WK,Hyderabad Kingsmen,6.5
-P111,HK Batter 1,BAT,Hyderabad Kingsmen,8.0
-P112,HK Batter 2,BAT,Hyderabad Kingsmen,9.0
-P113,HK Batter 3,BAT,Hyderabad Kingsmen,7.5
-P114,HK Batter 4,BAT,Hyderabad Kingsmen,10.0
-P115,HK Batter 5,BAT,Hyderabad Kingsmen,8.5
-P116,HK Batter 6,BAT,Hyderabad Kingsmen,9.0
-P117,HK AllRounder 1,AR,Hyderabad Kingsmen,7.0
-P118,HK AllRounder 2,AR,Hyderabad Kingsmen,7.0
-P119,HK Bowler 1,BOWL,Hyderabad Kingsmen,8.5
-P120,HK Bowler 2,BOWL,Hyderabad Kingsmen,10.0
-P121,HK Bowler 3,BOWL,Hyderabad Kingsmen,7.0
-P122,HK Bowler 4,BOWL,Hyderabad Kingsmen,9.5
-P123,HK Bowler 5,BOWL,Hyderabad Kingsmen,7.5
-P124,HK Bowler 6,BOWL,Hyderabad Kingsmen,8.5
-P125,HK Bowler 7,BOWL,Hyderabad Kingsmen,9.0
-P126,HK Bowler 8,BOWL,Hyderabad Kingsmen,10.0
-P127,RP Keeper 1,WK,Rawalpindiz,8.5
-P128,RP Batter 1,BAT,Rawalpindiz,9.5
-P129,RP Batter 2,BAT,Rawalpindiz,7.5
-P130,RP Batter 3,BAT,Rawalpindiz,8.5
-P131,RP Batter 4,BAT,Rawalpindiz,9.5
-P132,RP Batter 5,BAT,Rawalpindiz,10.0
-P133,RP AllRounder 1,AR,Rawalpindiz,10.5
-P134,RP AllRounder 2,AR,Rawalpindiz,8.5
-P135,RP Bowler 1,BOWL,Rawalpindiz,9.0
-P136,RP Bowler 2,BOWL,Rawalpindiz,7.0
-P137,RP Bowler 3,BOWL,Rawalpindiz,7.5
-P138,RP Bowler 4,BOWL,Rawalpindiz,8.5
-P139,RP Bowler 5,BOWL,Rawalpindiz,10.0
-P140,RP Bowler 6,BOWL,Rawalpindiz,9.5
-P141,RP Bowler 7,BOWL,Rawalpindiz,8.5
-P142,RP Bowler 8,BOWL,Rawalpindiz,7.0
+player_id,name,franchise,role,credits
+P001,MDKJ Perera,Hyderabad Kingsmen,WK,10.5
+P002,Usman Khan,Hyderabad Kingsmen,WK,10.5
+P003,Hammad Azam,Hyderabad Kingsmen,BAT,7.5
+P004,Irfan Khan,Hyderabad Kingsmen,BAT,6.5
+P005,M Labuschagne,Hyderabad Kingsmen,BAT,7.5
+P006,Maaz Sadaqat,Hyderabad Kingsmen,BAT,8.5
+P007,Rizwan Mehmood,Hyderabad Kingsmen,BAT,7.5
+P008,Saad Ali,Hyderabad Kingsmen,BAT,7.5
+P009,Sharjeel Khan,Hyderabad Kingsmen,BAT,7.5
+P010,GJ Maxwell,Hyderabad Kingsmen,AR,7.5
+P011,Hassan Khan,Hyderabad Kingsmen,AR,7.5
+P012,Saim Ayub,Hyderabad Kingsmen,AR,10.5
+P013,Akif Javed,Hyderabad Kingsmen,BOWL,9.0
+P014,Asif Mehmood,Hyderabad Kingsmen,BOWL,7.5
+P015,Hunain Shah,Hyderabad Kingsmen,BOWL,6.0
+P016,M Theekshana,Hyderabad Kingsmen,BOWL,7.5
+P017,Mohammad Ali,Hyderabad Kingsmen,BOWL,9.5
+P018,RP Meredith,Hyderabad Kingsmen,BOWL,8.0
+P019,AGS Gous,Islamabad United,WK,8.0
+P020,DP Conway,Islamabad United,WK,7.5
+P021,Haider Ali,Islamabad United,BAT,6.0
+P022,MS Chapman,Islamabad United,BAT,6.0
+P023,Mohammad Faiq,Islamabad United,BAT,7.5
+P024,Mohsin Riaz,Islamabad United,BAT,7.5
+P025,Sameer Minhas,Islamabad United,BAT,7.5
+P026,CJ Green,Islamabad United,AR,7.5
+P027,Faheem Ashraf,Islamabad United,AR,9.5
+P028,Imad Wasim,Islamabad United,AR,9.5
+P029,Shadab Khan,Islamabad United,AR,10.5
+P030,Mehran Mumtaz,Islamabad United,BOWL,7.5
+P031,Mohammad Hasnain,Islamabad United,BOWL,6.0
+P032,RJ Gleeson,Islamabad United,BOWL,7.5
+P033,Salman Irshad,Islamabad United,BOWL,8.5
+P034,Salman Mirza,Islamabad United,BOWL,10.5
+P035,Azam Khan,Karachi Kings,WK,6.5
+P036,Saad Baig,Karachi Kings,WK,6.0
+P037,DA Warner,Karachi Kings,BAT,9.5
+P038,JJ Roy,Karachi Kings,BAT,9.0
+P039,RR Hendricks,Karachi Kings,BAT,10.0
+P040,Waseem Muhammad,Karachi Kings,BAT,7.5
+P041,Agha Salman,Karachi Kings,AR,9.0
+P042,Khushdil Shah,Karachi Kings,AR,8.0
+P043,MM Ali,Karachi Kings,AR,7.5
+P044,A Zampa,Karachi Kings,BOWL,7.5
+P045,Abbas Afridi,Karachi Kings,BOWL,10.0
+P046,Hasan Ali,Karachi Kings,BOWL,10.0
+P047,Ihsanullah,Karachi Kings,BOWL,7.5
+P048,Mir Hamza,Karachi Kings,BOWL,8.0
+P049,Mohammad Hamza,Karachi Kings,BOWL,7.5
+P050,Rizwanullah,Karachi Kings,BOWL,7.5
+P051,Shahid Aziz,Karachi Kings,BOWL,10.0
+P052,Zahid Mahmood,Karachi Kings,BOWL,8.5
+P053,Haseebullah Khan,Lahore Qalandars,WK,6.5
+P054,Abdullah Shafique,Lahore Qalandars,BAT,8.5
+P055,Asif Ali,Lahore Qalandars,BAT,6.0
+P056,Fakhar Zaman,Lahore Qalandars,BAT,8.5
+P057,KIC Asalanka,Lahore Qalandars,BAT,7.5
+P058,Mohammad Farooq,Lahore Qalandars,BAT,7.5
+P059,Muhammad Naeem,Lahore Qalandars,BAT,9.0
+P060,Parvez Hossain Emon,Lahore Qalandars,BAT,7.5
+P061,RA Herman,Lahore Qalandars,BAT,7.5
+P062,RP Burl,Lahore Qalandars,BAT,7.5
+P063,DN Wellalage,Lahore Qalandars,AR,7.5
+P064,DR Sams,Lahore Qalandars,AR,9.0
+P065,Sikandar Raza,Lahore Qalandars,AR,10.0
+P066,Haris Rauf,Lahore Qalandars,BOWL,7.5
+P067,Mustafizur Rahman,Lahore Qalandars,BOWL,7.5
+P068,Shaheen Shah Afridi,Lahore Qalandars,BOWL,10.5
+P069,Ubaid Shah,Lahore Qalandars,BOWL,7.0
+P070,Usama Mir,Lahore Qalandars,BOWL,9.5
+P071,JR Philippe,Multan Sultans,WK,7.5
+P072,Sahibzada Farhan,Multan Sultans,WK,10.5
+P073,AJ Turner,Multan Sultans,BAT,6.0
+P074,Awais Zafar,Multan Sultans,BAT,7.5
+P075,SPD Smith,Multan Sultans,BAT,7.5
+P076,Shan Masood,Multan Sultans,BAT,6.0
+P077,Arafat Minhas,Multan Sultans,AR,7.0
+P078,Mohammad Nawaz,Multan Sultans,AR,7.0
+P079,Faisal Akram,Multan Sultans,BOWL,7.0
+P080,Mohammad Imran,Multan Sultans,BOWL,7.0
+P081,Mohammad Wasim,Multan Sultans,BOWL,9.0
+P082,Momin Qamar,Multan Sultans,BOWL,7.5
+P083,Muhammad Ismail,Multan Sultans,BOWL,7.5
+P084,PM Siddle,Multan Sultans,BOWL,7.5
+P085,Shehzad Gul,Multan Sultans,BOWL,7.5
+P086,BKG Mendis,Peshawar Zalmi,WK,8.0
+P087,Mohammad Haris,Peshawar Zalmi,WK,7.5
+P088,Abdul Samad,Peshawar Zalmi,BAT,7.0
+P089,Babar Azam,Peshawar Zalmi,BAT,10.5
+P090,Farhan Yousaf,Peshawar Zalmi,BAT,7.5
+P091,JM Vince,Peshawar Zalmi,BAT,9.0
+P092,AM Hardie,Peshawar Zalmi,AR,7.5
+P093,Aamer Jamal,Peshawar Zalmi,AR,8.0
+P094,Iftikhar Ahmed,Peshawar Zalmi,AR,7.5
+P095,MG Bracewell,Peshawar Zalmi,AR,8.0
+P096,Ali Raza,Peshawar Zalmi,BOWL,8.5
+P097,Khurram Shahzad,Peshawar Zalmi,BOWL,9.5
+P098,Mohammad Basit,Peshawar Zalmi,BOWL,7.5
+P099,Nahid Rana,Peshawar Zalmi,BOWL,7.5
+P100,Shoriful Islam,Peshawar Zalmi,BOWL,7.5
+P101,Sufiyan Muqeem,Peshawar Zalmi,BOWL,6.5
+P102,BR McDermott,Quetta Gladiators,WK,7.5
+P103,LD Chandimal,Quetta Gladiators,WK,8.5
+P104,Ahsan Ali,Quetta Gladiators,BAT,7.5
+P105,BJ Jacobs,Quetta Gladiators,BAT,7.5
+P106,Hassan Nawaz,Quetta Gladiators,BAT,9.5
+P107,Khawaja Nafay,Quetta Gladiators,BAT,7.0
+P108,RR Rossouw,Quetta Gladiators,BAT,7.0
+P109,SB Harper,Quetta Gladiators,BAT,7.5
+P110,Saud Shakeel,Quetta Gladiators,BAT,9.0
+P111,Shamyl Hussain,Quetta Gladiators,BAT,7.5
+P112,TK Curran,Quetta Gladiators,AR,7.5
+P113,AS Joseph,Quetta Gladiators,BOWL,9.5
+P114,Abrar Ahmed,Quetta Gladiators,BOWL,9.5
+P115,Ahmed Daniyal,Quetta Gladiators,BOWL,10.0
+P116,BR Hampton,Quetta Gladiators,BOWL,7.5
+P117,Jahandad Khan,Quetta Gladiators,BOWL,6.5
+P118,Kashif Bhatti,Quetta Gladiators,BOWL,7.5
+P119,Khalil Ahmed,Quetta Gladiators,BOWL,7.5
+P120,Saqib Khan,Quetta Gladiators,BOWL,7.5
+P121,Usman Tariq,Quetta Gladiators,BOWL,8.0
+P122,Mohammad Rizwan,Rawalpindiz,WK,10.5
+P123,SW Billings,Rawalpindiz,WK,7.5
+P124,Abdullah Fazal,Rawalpindiz,BAT,7.5
+P125,D Forrester,Rawalpindiz,BAT,7.5
+P126,Kamran Ghulam,Rawalpindiz,BAT,6.5
+P127,Shahzaib Khan,Rawalpindiz,BAT,7.5
+P128,UT Khawaja,Rawalpindiz,BAT,7.5
+P129,Yasir Khan,Rawalpindiz,BAT,7.5
+P130,DJ Mitchell,Rawalpindiz,AR,10.0
+P131,Saad Masood,Rawalpindiz,AR,7.0
+P132,Amad Butt,Rawalpindiz,BOWL,7.5
+P133,Asif Afridi,Rawalpindiz,BOWL,6.5
+P134,BV Sears,Rawalpindiz,BOWL,7.5
+P135,CE McConchie,Rawalpindiz,BOWL,7.5
+P136,Jalat Khan,Rawalpindiz,BOWL,7.5
+P137,Mohammad Amir,Rawalpindiz,BOWL,8.5
+P138,Mohammad Amir Khan,Rawalpindiz,BOWL,6.5
+P139,Mubasir Khan,Rawalpindiz,BOWL,7.5
+P140,Naseem Shah,Rawalpindiz,BOWL,8.0
+P141,Razaullah,Rawalpindiz,BOWL,7.5
+P142,Rishad Hossain,Rawalpindiz,BOWL,10.0

@@ -11,3 +11,6 @@ venv/
 
 # Saved team data created at runtime (never push this)
 data/team.json
+
+# Teams registered through the API at runtime (never push this)
+data/teams.json

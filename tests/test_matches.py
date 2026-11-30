@@ -53,11 +53,22 @@ class CardTests(unittest.TestCase):
 
 
 class RealFileTests(unittest.TestCase):
-    def test_every_match_has_two_innings_and_extra_balls(self):
-        for number in range(1, 5):
-            match = matches.load_match(matches.match_path(number))
+    def test_twelve_released_matches_with_two_innings(self):
+        season = matches.load_season()
+        self.assertEqual(len(season), 12)
+        for match in season:
             self.assertEqual(len(match["innings"]), 2)
-            self.assertGreaterEqual(matches.count_deliveries(match), 240)
+            self.assertLessEqual(matches.extra_deliveries(match), matches.count_deliveries(match))
+
+    def test_extras_are_counted_not_assumed(self):
+        # match 10 was short: 171 deliveries. 171 - 240 would be nonsense.
+        match = matches.load_match(matches.match_path(10))
+        self.assertEqual(matches.count_deliveries(match), 171)
+        self.assertEqual(matches.extra_deliveries(match), 15)
+
+    def test_farhan_hundred_in_match_7(self):
+        card = matches.batter_card(matches.load_match(matches.match_path(7)), "Sahibzada Farhan")
+        self.assertEqual((card["runs"], card["balls"], card["fours"], card["sixes"]), (106, 56, 7, 8))
 
     def test_runs_in_card_match_runs_function(self):
         match = matches.load_match(matches.match_path(1))
@@ -73,3 +84,27 @@ class RealFileTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ScorecardTests(unittest.TestCase):
+    """Session 6, step 4 and Try it yourself, on match 1."""
+
+    def setUp(self):
+        from ali_dugout import matches
+        self.m = matches
+        self.match = matches.load_match(matches.match_path(1))
+
+    def test_summary_and_innings(self):
+        summary = self.m.match_summary(self.match)
+        self.assertEqual((summary["winner"], summary["margin"]), ("Lahore Qalandars", "by 69 runs"))
+        self.assertEqual(self.m.innings_runs(self.match), {"Lahore Qalandars": 199, "Hyderabad Kingsmen": 130})
+
+    def test_top_scorers(self):
+        self.assertEqual(self.m.top_scorers(self.match, 2), [("Fakhar Zaman", 53), ("Haseebullah Khan", 40)])
+        self.assertEqual(self.m.batter_card(self.match, "Haseebullah Khan")["balls"], 28)
+
+    def test_bowler_card_dots_wides(self):
+        self.assertEqual(self.m.bowler_card(self.match, "Shaheen Shah Afridi"),
+                         {"wickets": 1, "conceded": 28, "balls": 24})
+        self.assertEqual((self.m.dot_balls(self.match), self.m.wides(self.match)), (81, 9))
+        self.assertEqual(self.m.most_expensive_over(self.match)[0], 22)

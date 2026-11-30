@@ -2,7 +2,10 @@
 
     python -m ali_dugout.main
     python -m ali_dugout.main --reverse          # league table most expensive first
-    python -m ali_dugout.main --match 2 --batter "KK Batter 1"
+    python -m ali_dugout.main --match 7 --batter "Sahibzada Farhan"
+
+Week 3 has its own entry points: python -m ali_dugout.season, python -m ali_dugout.report,
+python score.py, python check_points.py and python check_report.py.
 """
 
 import argparse
@@ -51,7 +54,7 @@ def show_match(number, batter):
 def main():
     parser = argparse.ArgumentParser(description="Dugout fantasy league demo")
     parser.add_argument("--reverse", action="store_true", help="sort the league table most expensive first")
-    parser.add_argument("--match", type=int, default=1, help="match number to summarise (1-4)")
+    parser.add_argument("--match", type=int, default=1, help="match number to summarise (1-12)")
     parser.add_argument("--batter", help="print a batting card for this batter in --match")
     args = parser.parse_args()
 

@@ -3,57 +3,57 @@
     "team_name": "Lahore Lions",
     "owner": "Ayesha",
     "player_ids": [
-      "P058",
-      "P069",
-      "P032",
-      "P023",
-      "P100",
-      "P136",
+      "P122",
       "P089",
-      "P025",
-      "P091",
-      "P082",
-      "P112"
+      "P056",
+      "P075",
+      "P039",
+      "P065",
+      "P012",
+      "P068",
+      "P114",
+      "P101",
+      "P015"
     ],
-    "captain_id": "P058",
-    "vice_captain_id": "P069"
+    "captain": "P089",
+    "vice_captain": "P068"
+  },
+  {
+    "team_name": "Gully Strikers",
+    "owner": "Bilal",
+    "player_ids": [
+      "P071",
+      "P037",
+      "P110",
+      "P025",
+      "P130",
+      "P029",
+      "P078",
+      "P046",
+      "P034",
+      "P121",
+      "P140"
+    ],
+    "captain": "P130",
+    "vice_captain": "P029"
   },
   {
     "team_name": "Model Town XI",
-    "owner": "Bilal",
+    "owner": "Hira",
     "player_ids": [
-      "P127",
-      "P134",
-      "P087",
-      "P093",
-      "P004",
-      "P063",
+      "P089",
+      "P071",
+      "P051",
+      "P037",
+      "P106",
       "P064",
-      "P054",
-      "P095",
-      "P030",
-      "P084"
+      "P040",
+      "P085",
+      "P112",
+      "P079",
+      "P134"
     ],
-    "captain_id": "P127",
-    "vice_captain_id": "P134"
-  },
-  {
-    "team_name": "Gulberg Giants",
-    "owner": "Chaudhry",
-    "player_ids": [
-      "P131",
-      "P070",
-      "P108",
-      "P101",
-      "P074",
-      "P007",
-      "P129",
-      "P035",
-      "P014",
-      "P056",
-      "P041"
-    ],
-    "captain_id": "P131",
-    "vice_captain_id": "P070"
+    "captain": "P037",
+    "vice_captain": "P106"
   }
 ]

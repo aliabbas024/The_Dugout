@@ -1,8 +1,8 @@
 """Generate PLACEHOLDER data in the same format as the course files.
 
-The real player pool (142 players) and Cricsheet match files were shared by the instructor;
-replace data/players.csv and data/matches/*.json with those. Everything here is seeded, so
-running this script twice gives identical files.
+The real Week 3 data pack now lives in data/. This script only ever writes into
+data/placeholder/, so running it can never overwrite the real course files. Everything
+here is seeded, so running it twice gives identical files.
 
     python scripts/generate_data.py
 """
@@ -20,7 +20,7 @@ from ali_dugout.loader import load_players  # noqa: E402
 from ali_dugout.models import FantasyTeam  # noqa: E402
 from ali_dugout.rules import broken_rule_names  # noqa: E402
 
-DATA = ROOT / "data"
+DATA = ROOT / "data" / "placeholder"
 rng = random.Random(2026)
 
 FRANCHISES = [
