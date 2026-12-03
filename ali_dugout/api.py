@@ -141,6 +141,10 @@ def broken_rules(team):
     ]
 
 
+# Declared so /docs lists the 404 these routes send for an unknown id.
+NOT_FOUND = {404: {"description": "No team is registered with that id"}}
+
+
 # --- health & players ------------------------------------------------------------------------
 
 
@@ -186,7 +190,7 @@ def players_sorted_by_credits(order: str = "desc", limit: Optional[int] = None):
     return {"order": order, "count": len(ranked), "players": [p.to_dict() for p in ranked]}
 
 
-@app.get("/players/{player_id}")
+@app.get("/players/{player_id}", responses={404: {"description": "No player with that id"}})
 def get_player(player_id: str):
     """One player by id (p089 works as well as P089), or 404 if there is no such player."""
     try:
@@ -213,7 +217,7 @@ def list_teams():
     }
 
 
-@app.get("/teams/{team_id}")
+@app.get("/teams/{team_id}", responses=NOT_FOUND)
 def get_team(team_id: int):
     """One registered team with its players and credits used and left, or 404."""
     try:
@@ -222,7 +226,7 @@ def get_team(team_id: int):
         raise HTTPException(status_code=404, detail=str(err))
 
 
-@app.get("/teams/{team_id}/credits")
+@app.get("/teams/{team_id}/credits", responses=NOT_FOUND)
 def team_credits(team_id: int):
     """Credits used and left for one registered team. My own endpoint."""
     try:
@@ -231,7 +235,7 @@ def team_credits(team_id: int):
         raise HTTPException(status_code=404, detail=str(err))
 
 
-@app.get("/teams/{team_id}/points")
+@app.get("/teams/{team_id}/points", responses=NOT_FOUND)
 def team_points(team_id: int):
     """Deliverable 3: what a registered team has scored this season.
 
