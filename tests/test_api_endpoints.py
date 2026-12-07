@@ -15,6 +15,7 @@ from pydantic import ValidationError
 
 from dugout.loader import DATA_DIR, read_team_entries
 from tests.api_helper import fresh_api
+from tests.season12 import season_after_match12
 
 try:
     from fastapi.testclient import TestClient
@@ -106,7 +107,8 @@ class ApiFunctionTests(unittest.TestCase):
 @unittest.skipUnless(HAVE_CLIENT, "httpx not installed")
 class ApiHttpTests(unittest.TestCase):
     def setUp(self):
-        self.client = TestClient(fresh_api().app)
+        self.api = fresh_api()
+        self.client = TestClient(self.api.app)
 
     def test_health(self):
         body = self.client.get("/health").json()
@@ -141,7 +143,10 @@ class ApiHttpTests(unittest.TestCase):
         self.assertEqual(self.client.post("/teams", json={"team_name": "x"}).status_code, 422)
 
     def test_team_points(self):
-        body = self.client.get("/teams/1/points").json()
+        from unittest import mock
+
+        with mock.patch.object(self.api, "SEASON", season_after_match12()):
+            body = self.client.get("/teams/1/points").json()
         self.assertEqual((body["owner"], body["total_points"], body["matches_played"]), ("Ayesha", 1359.5, 12))
         self.assertEqual(len(body["players"]), 11)
         self.assertEqual(self.client.get("/teams/9999/points").status_code, 404)

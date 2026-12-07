@@ -8,6 +8,7 @@ from dugout import report, season
 from dugout.loader import DATA_DIR, load_players, load_teams
 from dugout.matches import load_season
 from dugout.tally import player_roles
+from tests.season12 import season_after_match12
 
 PLAYERS = load_players()
 DELIVERIES = season.add_flags(season.load_deliveries())
@@ -76,7 +77,7 @@ class ReportTests(unittest.TestCase):
 
     def test_leaderboard_is_the_official_one(self):
         teams = load_teams(DATA_DIR / "class_teams.csv", PLAYERS)
-        mine = report.class_leaderboard(teams, load_season(), player_roles(PLAYERS))
+        mine = report.class_leaderboard(teams, season_after_match12(), player_roles(PLAYERS))
         official = pd.read_csv(DATA_DIR / "leaderboard_after_match12.csv")
         pd.testing.assert_frame_equal(mine[official.columns], official, check_dtype=False)
 

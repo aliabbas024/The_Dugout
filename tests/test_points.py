@@ -13,6 +13,7 @@ from dugout.loader import DATA_DIR, load_players, load_team, load_teams
 from dugout.matches import load_match, load_season, match_path
 from dugout.models import FantasyTeam
 from dugout.tally import player_roles
+from tests.season12 import season_after_match12
 
 PLAYERS = load_players()
 ROLES = player_roles(PLAYERS)
@@ -178,7 +179,7 @@ class EngineTests(unittest.TestCase):
         self.assertEqual(pts.multiplier_for(team.vice_captain, rebuilt), 1.5)
 
     def test_class_season_totals(self):
-        season = load_season()
+        season = season_after_match12()   # the brief's totals are after match 12
         totals = {t.owner: pts.team_season_points(t, season, ROLES)["total"]
                   for t in load_teams(DATA_DIR / "class_teams.csv", PLAYERS)}
         self.assertEqual(totals, {"Bilal": 2172.5, "Zainab": 1845.5, "Usman": 1524.0,
@@ -191,8 +192,11 @@ class EngineTests(unittest.TestCase):
 
         from tests.api_helper import fresh_api
 
+        from unittest import mock
+
         api = fresh_api()
-        body = api.team_points(1)
+        with mock.patch.object(api, "SEASON", season_after_match12()):
+            body = api.team_points(1)
         self.assertEqual((body["owner"], body["total_points"], body["matches_played"]), ("Ayesha", 1359.5, 12))
         self.assertEqual(body["per_match"][:3], [278.5, 33.0, 170.0])
         with self.assertRaises(HTTPException) as ctx:

@@ -55,7 +55,9 @@ class CardTests(unittest.TestCase):
 class RealFileTests(unittest.TestCase):
     def test_twelve_released_matches_with_two_innings(self):
         season = matches.load_season()
-        self.assertEqual(len(season), 12)
+        self.assertGreaterEqual(len(season), 12)   # 13 once the final is in
+        for number in range(1, 13):
+            self.assertTrue(matches.match_path(number).exists())
         for match in season:
             self.assertEqual(len(match["innings"]), 2)
             self.assertLessEqual(matches.extra_deliveries(match), matches.count_deliveries(match))

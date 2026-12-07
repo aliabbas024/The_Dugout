@@ -184,6 +184,7 @@ Player credits and the class teams come from the course data packs.
 |---|---|
 | `data/players.csv` | this season's pool, 142 players with roles, franchises and credits |
 | `data/matches/match_01..12.json` | this season, the matches released so far (drop `match_13.json` in for the final) |
+| `data/practice/match_13_practice.json` | an **invented** practice final (made by `scripts/make_practice_match.py`), not the real match 13; nothing reads it unless you pass it to `score.py`. It proved the code and tests work with a 13th match |
 | `data/deliveries.csv` | last season, every ball (7,672 rows), for the report |
 | `data/class_teams.csv`, `data/my_team.csv` | the seven class teams, and mine |
 | `data/good_teams.json`, `data/bad_teams.json` | three legal teams, six illegal ones |
