@@ -13,7 +13,7 @@ from pathlib import Path
 
 import _path  # noqa: F401
 
-from ali_dugout.loader import (
+from dugout.loader import (
     DATA_DIR,
     load_players,
     load_team,
@@ -22,7 +22,7 @@ from ali_dugout.loader import (
     read_team_entries,
     save_teams_json,
 )
-from ali_dugout.matches import (
+from dugout.matches import (
     batter_card,
     batter_runs,
     bowler_card,

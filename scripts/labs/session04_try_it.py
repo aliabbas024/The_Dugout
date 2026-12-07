@@ -5,9 +5,9 @@
 
 import _path  # noqa: F401
 
-from ali_dugout import rules
-from ali_dugout.loader import DATA_DIR, load_players, load_teams
-from ali_dugout.models import League
+from dugout import rules
+from dugout.loader import DATA_DIR, load_players, load_teams
+from dugout.models import League
 
 
 def main():

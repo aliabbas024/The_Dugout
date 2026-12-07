@@ -18,8 +18,8 @@ The other labs' Try-it tasks are built into the code itself:
 
 | Lab | Task | Where |
 |---|---|---|
-| Lab 1 | `is_bowler`, `can_afford` | `Player` in `ali_dugout/models.py` |
+| Lab 1 | `is_bowler`, `can_afford` | `Player` in `dugout/models.py` |
 | Lab 2 | `most_expensive`, remaining budget | `FantasyTeam.most_expensive`, `FantasyTeam.remaining_credits` |
 | Lab 4 | duplicate rule, ranking both ways | `rules.check_no_duplicates`, `League.rank_teams(reverse=True)` |
-| Lab 7 | `GET /franchises`, `max_credits`, several roles, docstrings | `ali_dugout/api.py`: `/players?role=BAT&role=AR&max_credits=7` |
-| Lab 8 | `/teams/{id}/credits`, 409 for a repeated name, problems one object per rule, `max_length` on `player_ids`, my two illegal teams | `ali_dugout/api.py`, `my_bad_teams.md` |
+| Lab 7 | `GET /franchises`, `max_credits`, several roles, docstrings | `dugout/api.py`: `/players?role=BAT&role=AR&max_credits=7` |
+| Lab 8 | `/teams/{id}/credits`, 409 for a repeated name, problems one object per rule, `max_length` on `player_ids`, my two illegal teams | `dugout/api.py`, `my_bad_teams.md` |

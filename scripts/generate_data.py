@@ -16,9 +16,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from ali_dugout.loader import load_players  # noqa: E402
-from ali_dugout.models import FantasyTeam  # noqa: E402
-from ali_dugout.rules import broken_rule_names  # noqa: E402
+from dugout.loader import load_players  # noqa: E402
+from dugout.models import FantasyTeam  # noqa: E402
+from dugout.rules import broken_rule_names  # noqa: E402
 
 DATA = ROOT / "data" / "placeholder"
 rng = random.Random(2026)

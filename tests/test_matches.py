@@ -1,6 +1,6 @@
 import unittest
 
-from ali_dugout import matches
+from dugout import matches
 
 
 def delivery(batter, off_bat, **extra):
@@ -76,7 +76,7 @@ class RealFileTests(unittest.TestCase):
         self.assertEqual(matches.batter_card(match, name)["runs"], matches.batter_runs(match, name))
 
     def test_missing_file_raises_data_load_error(self):
-        from ali_dugout.errors import DataLoadError
+        from dugout.errors import DataLoadError
 
         with self.assertRaises(DataLoadError):
             matches.load_match(matches.match_path(99))
@@ -90,7 +90,7 @@ class ScorecardTests(unittest.TestCase):
     """Session 6, step 4 and Try it yourself, on match 1."""
 
     def setUp(self):
-        from ali_dugout import matches
+        from dugout import matches
         self.m = matches
         self.match = matches.load_match(matches.match_path(1))
 

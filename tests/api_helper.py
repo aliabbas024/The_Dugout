@@ -9,8 +9,8 @@ import json
 import tempfile
 from pathlib import Path
 
-from ali_dugout import api, services
-from ali_dugout.loader import DATA_DIR
+from dugout import api, services
+from dugout.loader import DATA_DIR
 
 _TEMP = tempfile.TemporaryDirectory()
 

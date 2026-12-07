@@ -11,10 +11,10 @@ import csv
 
 import numpy as np
 
-from ali_dugout.loader import load_players, load_teams
-from ali_dugout.matches import load_match
-from ali_dugout.tally import match_arrays, player_roles
-import ali_dugout.points as pts
+from dugout.loader import load_players, load_teams
+from dugout.matches import load_match
+from dugout.tally import match_arrays, player_roles
+import dugout.points as pts
 
 PASS, FAIL, TODO = "  ok  ", " WRONG", "  --  "
 results = []

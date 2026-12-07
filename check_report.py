@@ -10,11 +10,11 @@ so that "mine looks about right" is never the test.
 import numpy as np
 import pandas as pd
 
-from ali_dugout.loader import load_players, load_teams
-from ali_dugout.matches import load_match
-from ali_dugout.report import build_report, class_leaderboard
-from ali_dugout.season import load_deliveries
-from ali_dugout.tally import player_roles
+from dugout.loader import load_players, load_teams
+from dugout.matches import load_match
+from dugout.report import build_report, class_leaderboard
+from dugout.season import load_deliveries
+from dugout.tally import player_roles
 
 NUMERIC = [
     "matches", "runs", "balls_faced", "strike_rate", "fours", "sixes", "wickets",

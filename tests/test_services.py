@@ -1,13 +1,13 @@
 import unittest
 
-from ali_dugout import services
-from ali_dugout.errors import (
+from dugout import services
+from dugout.errors import (
     DuplicateTeamError,
     InvalidTeamError,
     PlayerNotFoundError,
     TeamNotFoundError,
 )
-from ali_dugout.loader import DATA_DIR, load_players, load_teams_csv, load_teams_json
+from dugout.loader import DATA_DIR, load_players, load_teams_csv, load_teams_json
 
 PLAYERS = load_players()
 

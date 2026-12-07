@@ -1,244 +1,226 @@
-# Dugout – Fantasy Cricket League
+# Dugout
 
-Advanced Python for AI, LiveX Nano Degree Batch 3 (B-3). Ali.
+Dugout is a fantasy cricket league built on real, ball-by-ball PSL 2026 data, written for
+Advanced Python for AI (LiveX Nano Degree, Batch 3) by Ali. It runs our class league: you
+pick eleven players under 100 credits, register the team through a web API that refuses
+illegal teams with a clear reason, and the points engine scores every ball of the season.
+You can also read last season's report, see the class leaderboard, and ask the API to
+auto-pick the best-value legal XI.
 
-A fantasy cricket league built on real PSL 2026 data. Pick 11 players, stay inside the rules
-(Week 1), register your team through a web API that refuses illegal teams with a clear
-message (Week 2), and score every ball of the season with NumPy and report on last season
-with pandas (Week 3).
+## Setup
 
-Match data from [Cricsheet](https://cricsheet.org), free to use.
-
-## Project layout
-
-```
-ali_dugout/            the Dugout package
-  constants.py         league limits (11 players, 100 credits, 7 per franchise, role limits)
-  errors.py            custom exceptions (DugoutError and friends)
-  models.py            Player, FantasyTeam, League and find_player
-  rules.py             one function per rule + run_all_rules
-  loader.py            csv / json loading and saving (my layout and the course layout)
-  matches.py           match JSON helpers: load_match, deliveries, batter_card, match_summary ...
-  services.py          team registry and query helpers used by the API
-  api.py               FastAPI app (incl. GET /teams/{id}/points)
-  main.py              older command-line demo (python -m ali_dugout.main)
-  tally.py             Week 3, given by the course: one NumPy card per player per match
-  points.py            Week 3, Sessions 9-10: the scoring rules and the points engine
-  season.py            Week 3, Session 11: six questions of last season (+ three of my own)
-  report.py            Week 3, Session 12: season report and class leaderboard
-main.py                Deliverables 1-2: pool, rule checks, my team, league table, bad teams
-match_report.py        a scorecard from one match file (Session 6)
-call_api.py            calls the running API the way another program would (Session 8)
-my_bad_teams.md        Deliverable 2 B2: my two illegal teams and the API's replies
-check_points.py        course self-check, Sessions 9-10 (42 checks)
-check_report.py        course self-check, Session 12 (report + leaderboard)
-score.py               course script: my team's season and the class table
-data/                  the data packs (see below); data/placeholder/ = my old generated data
-docs/fantasy_rules.md  scoring rules and the seven edge-case decisions from Session 10
-tests/                 unit tests
-scripts/labs/          lab steps and "Try it yourself" tasks that use Dugout (see its README)
-scripts/               generate_data.py (writes placeholder data into data/placeholder/ only)
-class_exercises/       practice code that is NOT part of Dugout (Weeks 1-3 warm-ups and drills)
-```
-
-The three course scripts are the course's own, with one change: they import `ali_dugout`
-(this repo's package name) instead of `dugout`.
-
-## Setup (from a fresh clone)
+Python 3.11 or newer. From a terminal, in an empty folder:
 
 ```
-git clone <this repository> dugout
-cd dugout
+git clone https://github.com/aliabbas024/The_Dugout.git
+cd The_Dugout
 python -m venv .venv
-.venv\Scripts\activate          # Windows      (macOS/Linux: source .venv/bin/activate)
+.venv\Scripts\activate          # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
-python main.py                   # Deliverables 1-2 report, no server needed
-uvicorn ali_dugout.api:app       # the API, then open http://127.0.0.1:8000/docs
 ```
 
-If PowerShell refuses to run `activate`, run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`
-once, answer Y, and activate again. Every path in the code is relative to the repository, so
-nothing needs editing on a new machine.
+If PowerShell refuses to run `activate`, run
+`Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once, answer Y, and activate again.
+Every path in the code is relative to the repository, so nothing needs editing.
 
-## Deliverable 1: the models (`python main.py`)
-
-`main.py` prints the player pool, checks every team in `data/sample_teams.csv`, shows my own
-XI, ranks every team in a `League`, and finally refuses the six bad teams (Deliverable 2).
-
-- **B1** `rules.check_no_duplicates`: one message per repeated player, naming them. It runs
-  inside `check_rules`.
-- **B2** two test teams at the end of `sample_teams.csv`: *Double Booked* (Sana) picks Hunain
-  Shah twice; *No Gloves* (Omar) has no wicket-keeper.
-- **B3** my XI from `data/my_team.csv` with the credits left.
-- **B4** the league table, cheapest first (`python main.py --reverse` for most expensive
-  first; `python main.py data/my_team.csv` names the team file).
+## Run it
 
 ```
-Summary: 2 legal, 6 illegal out of 8 teams
-...
-=== My team ===
+uvicorn dugout.api:app --reload
+```
 
-Team Ali XI by Ali:
-  Faheem Ashraf (Islamabad United, AR, 9.5 cr)
+The terminal ends with `Uvicorn running on http://127.0.0.1:8000`. Open
+http://127.0.0.1:8000/docs and you should see the Dugout Fantasy League API with every
+endpoint listed. `GET /health` answers
+`{"status": "ok", "players": 142, "teams": 0, "matches_released": 12, ...}`.
+
+Without the server:
+
+```
+python score.py                 # my team's season match by match, and the class table
+python -m dugout.report         # last season's report (writes report.csv) and the leaderboard
+```
+
+`python score.py` ends with the class table:
+
+```
+The class, after the matches released so far:
+  1. Bilal      Gully Strikers       2172.5
+  2. Zainab     Qalandar Fans        1845.5
+  3. Usman      Bowling Machine      1524.0
   ...
-Total credits: 99.0
-Captain: Faheem Ashraf, Vice-captain: Sahibzada Farhan
-Credits left: 1.0
-LEGAL
-
-=== Dugout League: league table, cheapest first ===
-Ten Men           Fatima       84.5   ILLEGAL
-Bowling Machine   Usman        87.5   ILLEGAL
-Gully Strikers    Bilal        97.5   LEGAL
-No Gloves         Omar         97.5   ILLEGAL
-Qalandar Fans     Zainab       98.5   ILLEGAL
-Ali XI            Ali          99.0   LEGAL
-Double Booked     Sana         99.5   ILLEGAL
-Lahore Lions      Ayesha      100.0   LEGAL
-Big Spenders      Hamza       112.0   ILLEGAL
-...
-6 of 6 teams refused
 ```
 
-The pool shows 142 players (WK 15, BAT 47, AR 22, BOWL 58), and the six class teams give the
-class results: Lahore Lions and Gully Strikers legal, the other four illegal.
+## The API
 
-## Deliverable 2: the API
-
-Start it with `uvicorn ali_dugout.api:app --reload` and open `/docs`. With the server running,
-`python call_api.py` in a second terminal posts the three good teams (201, ids 1-3) and the six
-bad ones (five 400s naming the rule, and 404 for Ghost Player's P999).
-
-- **Part A:** the five required endpoints, with the status codes in the table below.
-- **B1**, my own endpoints: `GET /franchises`, `GET /players/sorted`, `GET /teams/{id}/credits`
-  (and `GET /teams/{id}/points` from Week 3).
-- **B2:** [my_bad_teams.md](my_bad_teams.md), two illegal teams of my own with the exact replies.
-- **B3:** the `/docs` screenshot, taken from a fresh clone and submitted with the link.
-- **B4:** the setup section above.
-
-`python match_report.py 3` (or a file path) prints a scorecard for one match.
-
-## Deliverable 3: what gets run (all from the repo root)
+Register a team first (`POST /teams` in /docs, body below), then:
 
 ```
-python check_points.py          # 42 right, 0 wrong, 0 not written yet
-python check_report.py          # every column matches; all seven owners match
-python -m ali_dugout.season     # the six answers from Lab 11 section 2.3
-python -m ali_dugout.report     # prints both tables and writes report.csv (no index column)
-python score.py                 # my team (data/my_team.csv) and the class table
-uvicorn ali_dugout.api:app --reload     # then /docs -> GET /teams/{id}/points
+GET /players?role=BOWL
 ```
-
-| Session 11 question | Answer |
-|---|---|
-| Most sixes | Hassan Nawaz, 28 |
-| Most dot balls | Shaheen Shah Afridi, 114 |
-| Highest scoring ground (per match) | Rawalpindi, 364.2 |
-| Run rate: powerplay / middle / death | 9.14 / 8.36 / 10.97 |
-| Fastest scorer (200+ balls) | Hassan Nawaz, 163.52 |
-| Most wickets (no run outs) | Shaheen Shah Afridi, 19 |
-
-My own questions (in `season.py`): who scores fastest against Lahore Qalandars, who is most
-expensive in the death overs, and whether teams bat faster setting a target or chasing.
-
-## Run the older command-line demo
-
-```
-python -m ali_dugout.main
-python -m ali_dugout.main --reverse                                # most expensive team first
-python -m ali_dugout.main --match 7 --batter "Sahibzada Farhan"    # batting card from a match
-```
-
-## Start the API server
-
-```
-uvicorn ali_dugout.api:app --reload
-```
-
-Then open **http://127.0.0.1:8000/docs**. The server starts with no teams. Every team
-registered with `POST /teams` is saved to `data/teams.json` (not committed) and read back at
-start-up, so it survives a restart. Register the three teams in `data/good_teams.json` (or run
-`python call_api.py`) and team 1 is Ayesha's Lahore Lions, 1359.5 points after 12 matches.
-
-To pre-load a file at start-up instead, set `DUGOUT_TEAMS` first, for example
-`$env:DUGOUT_TEAMS="data/good_teams.json"` in PowerShell. Illegal teams in that file are
-skipped one by one and listed under `skipped_at_startup` in `/health`.
-
-### Endpoints
-
-| Method | Path | What it does |
-|---|---|---|
-| GET | `/health` | status, player count, team count, matches released |
-| GET | `/players?role=&franchise=&max_credits=` | list players; filters are optional and case-insensitive, `role` can repeat (`?role=BAT&role=AR`) |
-| GET | `/players/sorted?order=desc&limit=5` | players ordered by credits |
-| GET | `/players/{player_id}` | one player (`p089` works too), 404 if unknown |
-| GET | `/franchises` | player count, role mix and total credits per franchise |
-| GET | `/teams` | all registered teams |
-| GET | `/teams/{team_id}` | one team with its players, captains, credits used and left; 404 if unknown |
-| GET | `/teams/{team_id}/credits` | credits used and remaining |
-| GET | `/teams/{team_id}/points` | **Week 3:** total_points, per_match, matches_played and the last match pick by pick; 404 if unknown |
-| POST | `/teams` | register a team (201). Unknown player id → 404; illegal team → 400 with every problem listed; same name twice → 409; wrong shape → 422 |
-
-Example body for `POST /teams` (the shape of `data/good_teams.json`; `captain_id` and
-`vice_captain_id` are accepted too):
 
 ```json
 {
-  "team_name": "My XI",
+  "count": 58,
+  "players": [
+    {"player_id": "P013", "name": "Akif Javed", "role": "BOWL", "franchise": "Hyderabad Kingsmen", "credits": 9.0},
+    {"player_id": "P014", "name": "Asif Mehmood", "role": "BOWL", "franchise": "Hyderabad Kingsmen", "credits": 7.5},
+    "... 56 more"
+  ]
+}
+```
+
+```
+GET /teams/1/points
+```
+
+```json
+{
+  "team_id": 1,
+  "team_name": "Ali XI",
   "owner": "Ali",
-  "player_ids": ["P027", "P072", "..."],
+  "matches_played": 12,
+  "total_points": 1411.0,
+  "per_match": [284.0, 66.0, 0.0, 81.0, -2.0, 308.0, 241.5, 0.0, 79.0, 180.5, 100.0, 73.0],
+  "players": [
+    {"player_id": "P027", "name": "Faheem Ashraf", "played": false, "base": 0, "multiplier": 2.0, "points": 0.0},
+    {"player_id": "P072", "name": "Sahibzada Farhan", "played": true, "base": 48, "multiplier": 1.5, "points": 72.0},
+    "... the other nine picks in the last match"
+  ]
+}
+```
+
+The body that registered team 1 (`POST /teams` answers 201 with `"team_id": 1`):
+
+```json
+{
+  "team_name": "Ali XI",
+  "owner": "Ali",
+  "player_ids": ["P027", "P072", "P056", "P091", "P108", "P054", "P042", "P065", "P066", "P045", "P068"],
   "captain": "P027",
   "vice_captain": "P072"
 }
 ```
 
-Errors never come back as 500: an unknown player or team id is 404, a rule violation 400
-(the reply lists every problem and names the rule each one belongs to), a duplicate team
-name 409, and a body of the wrong shape 422.
+Errors are never a 500. An unknown player or team id is 404, a team that breaks a rule is
+400 and names every broken rule, the same team name twice is 409, and a body of the wrong
+shape is 422.
 
-## League rules
+| Method | Path | What it does |
+|---|---|---|
+| GET | `/health` | status, player count, team count, matches released |
+| GET | `/players?role=&franchise=&max_credits=` | the pool; every filter optional, `role` can repeat |
+| GET | `/players/sorted?order=desc&limit=5` | players ordered by credits |
+| GET | `/players/{player_id}` | one player, 404 if unknown |
+| GET | `/franchises` | player count, role mix and credits per franchise |
+| GET | `/teams` | every registered team |
+| GET | `/teams/{team_id}` | one team with players and credits; 404 if unknown |
+| GET | `/teams/{team_id}/credits` | credits used and left |
+| GET | `/teams/{team_id}/points` | season total, match by match, last match pick by pick |
+| GET | `/autopick` | **the twist**: the best legal XI under 100 credits |
+| GET | `/teams/{team_id}/suggest` | **the twist** next to a registered team, and the points it missed |
+| POST | `/teams` | register a team: 201, or 400 / 404 / 409 / 422 |
 
-- exactly 11 players, at most 100 credits, at most 7 from one franchise
-- roles: WK 1–2, BAT 3–5, AR 1–3, BOWL 3–5
-- captain and vice-captain must both be set
-
-Rules I added: no player picked twice (Deliverable 1, B1), captain and vice-captain must be
-different people, both must be in the team, and a team name can only be registered once (409).
-
-Scoring rules and the seven Session 10 decisions are in [docs/fantasy_rules.md](docs/fantasy_rules.md).
-
-## Data
-
-| File | What it is |
-|---|---|
-| `players.csv` | this season's pool, 142 players |
-| `matches/match_01..12.json` | this season, the twelve matches released so far |
-| `deliveries.csv` | **last** season, every ball, 7,672 rows |
-| `worked_innings.csv`, `worked_spells.csv` (+ `_key`) | Session 9 worked examples |
-| `expected_points.csv` | every player's points in matches 5-9 |
-| `reference_report.csv`, `leaderboard_after_match12.csv` | Session 12 answer keys |
-| `class_teams.csv` | the seven class teams; `my_team.csv` is mine (Ali XI) |
-| `sample_teams.csv` | the six Week 1 teams plus my two test teams (Double Booked, No Gloves) |
-| `good_teams.json`, `bad_teams.json`, `bad_teams.csv` | three legal teams; six illegal ones in two formats |
-
-`bad_teams.json` holds six illegal teams, each breaking a **different** rule: Over the Moon
-(budget), Twelfth Man (12 players), Three Gloves (3 keepers), Pindi Boys (8 from one
-franchise), Absent Skipper (captain not in the team) and Ghost Player (unknown player id).
-
-My Week 1-2 generated placeholder data is kept in `data/placeholder/`.
+Registered teams are saved to `data/teams.json` (created by the server, not committed), so
+they survive a restart.
 
 ## Tests
 
 ```
-python -m unittest discover tests
+pytest -q tests
 ```
 
-The HTTP-level API tests need `httpx` (in requirements.txt) and are skipped without it. The
-same Deliverable 2 checks also run by calling the route functions directly, so they are
-covered either way. The API tests use a temporary teams file, never `data/teams.json`.
+122 should pass. 34 of them are the Week 4 pytest tests in `test_scoring.py`,
+`test_team_rules.py`, `test_json.py`, `test_api.py`, `test_twist.py` and
+`test_scoring_ai.py`; the rest are my earlier unittest tests, which pytest also runs.
+`python check_tests.py` then breaks four rules one at a time (the fifty bonus, the duck
+penalty, the franchise limit, the captain multiplier) and reports
+`4 of 4 breaks were caught by your tests.`
 
-## Scoring note
+The course's other self-checks still pass: `python check_points.py` (42 right, 0 wrong) and
+`python check_report.py` (every column matches, and the leaderboard is the official one).
 
-`is_ball_faced` follows the class definition: wides **and** no-balls are not counted as balls
-faced. Official scoring does count a no-ball as faced – call `is_ball_faced(d, count_noballs=True)`
-for that.
+## The twist
+
+**Auto-pick** (`dugout/twist.py`) returns the best legal XI that 100 credits can buy. It
+scores every player over the released matches with the same engine as the leaderboard,
+ranks everyone by points per credit, then walks down that list greedily, taking each
+player who still fits: the role limits, at most 7 from one franchise, the budget, and enough
+places left to meet every role minimum. It stops at eleven, and the two highest scorers
+become captain and vice-captain. The league's own `check_rules()` confirms the result is
+legal. See it with:
+
+```
+GET /autopick
+```
+
+```json
+{
+  "method": "greedy by points per credit, under the league rules",
+  "matches_used": 12,
+  "captain": "Hassan Nawaz",
+  "vice_captain": "Hasan Ali",
+  "credits_used": 85.0,
+  "credits_left": 15.0,
+  "expected_points": 2734.0,
+  "rule_problems": [],
+  "players": ["... eleven players with their season points and points per credit"]
+}
+```
+
+`GET /teams/1/suggest` puts it next to my own team: `"your_points": 1411.0,
+"suggested_points": 2734.0, "points_left_on_the_table": 1323.0`.
+
+Two honest limits. Greedy buys value, not the most points it could afford, so it leaves 15
+credits unspent. And it is scored on the same matches it picked from: it says who would have
+been the best buy so far, not a forecast of the next match.
+
+## Data
+
+Ball-by-ball match data from [Cricsheet](https://cricsheet.org), used under their terms.
+Player credits and the class teams come from the course data packs.
+
+| File | What it is |
+|---|---|
+| `data/players.csv` | this season's pool, 142 players with roles, franchises and credits |
+| `data/matches/match_01..12.json` | this season, the matches released so far (drop `match_13.json` in for the final) |
+| `data/deliveries.csv` | last season, every ball (7,672 rows), for the report |
+| `data/class_teams.csv`, `data/my_team.csv` | the seven class teams, and mine |
+| `data/good_teams.json`, `data/bad_teams.json` | three legal teams, six illegal ones |
+| `data/reference_report.csv`, `data/leaderboard_after_match12.csv`, `data/expected_points.csv`, `data/worked_*.csv` | the course's answer keys |
+
+## Known gaps
+
+The final (match 13) was not in the Week 4 files I had, so the numbers above cover twelve
+matches. Everything reads whatever is in `data/matches/`, so adding the file is enough.
+
+## Project layout
+
+```
+dugout/              the package
+  constants.py         team size, budget, role limits
+  errors.py            DugoutError and friends
+  models.py            Player, FantasyTeam, League, find_player
+  rules.py             one function per league rule
+  loader.py            CSV / JSON loading and saving
+  matches.py           match file helpers, load_season
+  services.py          team registry and query helpers for the API
+  api.py               the FastAPI app
+  tally.py             given by the course: one NumPy card per player per match
+  points.py            the scoring rules and the points engine
+  season.py            last season's questions (python -m dugout.season)
+  report.py            the season report and the class leaderboard
+  twist.py             Week 4: auto-pick
+  main.py              older command-line demo (python -m dugout.main)
+ali_dugout/          the package's old name; each module points at its dugout twin
+tests/               pytest and unittest tests (conftest.py is the course's fixtures)
+check_points.py, check_report.py, check_tests.py, score.py    course scripts
+main.py, match_report.py, call_api.py                          Weeks 1-2 scripts
+docs/                rules sheet, demo script
+AI_NOTES.md          where AI was used, and what I changed
+class_exercises/     practice code that is not part of Dugout
+scripts/             lab steps and the old placeholder-data generator
+```
+
+Scoring rules and the seven Session 10 decisions are in
+[docs/fantasy_rules.md](docs/fantasy_rules.md).

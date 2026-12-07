@@ -1,7 +1,15 @@
-"""dugout.constants is ali_dugout.constants (see dugout/__init__.py)."""
+"""Fixed league rules, kept in one place so every module agrees on them."""
 
-import sys
+TEAM_SIZE = 11
+MAX_CREDITS = 100
+# The franchise limit (7) is MAX_FROM_ONE_FRANCHISE in rules.py, beside the rule that uses it.
 
-import ali_dugout.constants
+# role code -> (minimum, maximum) players of that role in a team
+ROLE_LIMITS = {
+    "WK": (1, 2),
+    "BAT": (3, 5),
+    "AR": (1, 3),
+    "BOWL": (3, 5),
+}
 
-sys.modules[__name__] = ali_dugout.constants
+VALID_ROLES = tuple(ROLE_LIMITS)

@@ -11,14 +11,14 @@ It prints, in order:
     4. the league table (B4): every team, cheapest first
     5. the six teams in bad_teams.csv and bad_teams.json, each refused without a crash
 
-The other entry points: python match_report.py (a match scorecard), python -m ali_dugout.main
+The other entry points: python match_report.py (a match scorecard), python -m dugout.main
 (the older demo), and the Week 3 scripts listed in the README.
 """
 
 import argparse
 
-from ali_dugout.errors import DataLoadError, InvalidTeamError, PlayerNotFoundError
-from ali_dugout.loader import (
+from dugout.errors import DataLoadError, InvalidTeamError, PlayerNotFoundError
+from dugout.loader import (
     DATA_DIR,
     load_players,
     load_team,
@@ -27,7 +27,7 @@ from ali_dugout.loader import (
     read_team_rows,
     team_from_row,
 )
-from ali_dugout.models import FantasyTeam, League
+from dugout.models import FantasyTeam, League
 
 
 def show_pool(players):

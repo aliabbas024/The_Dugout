@@ -8,11 +8,11 @@ import unittest
 
 import numpy as np
 
-from ali_dugout import points as pts
-from ali_dugout.loader import DATA_DIR, load_players, load_team, load_teams
-from ali_dugout.matches import load_match, load_season, match_path
-from ali_dugout.models import FantasyTeam
-from ali_dugout.tally import player_roles
+from dugout import points as pts
+from dugout.loader import DATA_DIR, load_players, load_team, load_teams
+from dugout.matches import load_match, load_season, match_path
+from dugout.models import FantasyTeam
+from dugout.tally import player_roles
 
 PLAYERS = load_players()
 ROLES = player_roles(PLAYERS)
@@ -112,7 +112,7 @@ class SevenDecisionTests(unittest.TestCase):
 
     def test_2_wide_is_not_faced_but_is_charged_to_the_bowler(self):
         match = one_over_match([ball("A", "B", 0, extras={"wides": 1}), ball("A", "B", 2)])
-        from ali_dugout.tally import match_arrays
+        from dugout.tally import match_arrays
         cards = match_arrays(match)
         self.assertEqual(int(cards["A"]["legal_ball"].sum()), 1)
         self.assertEqual(int(cards["B"]["conceded"].sum()), 3)

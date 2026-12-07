@@ -1,6 +1,6 @@
 """Call the Dugout API the way another program would (Session 8).
 
-Start the server in one terminal:   uvicorn ali_dugout.api:app
+Start the server in one terminal:   uvicorn dugout.api:app
 then run this in a second one:      python call_api.py
 
 Nothing here imports the dugout package: it only talks HTTP, exactly as a phone app would.
@@ -33,7 +33,7 @@ def main():
     try:
         print(requests.get(f"{BASE}/health", timeout=5).json())
     except requests.ConnectionError:
-        print(f"Nothing is listening on {BASE}. Start it with: uvicorn ali_dugout.api:app")
+        print(f"Nothing is listening on {BASE}. Start it with: uvicorn dugout.api:app")
         return
 
     bowlers = requests.get(f"{BASE}/players", params={"role": "BOWL"}, timeout=5).json()

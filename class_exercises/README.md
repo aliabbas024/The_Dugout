@@ -1,8 +1,8 @@
 # Class exercises (not part of Dugout)
 
-Practice code from the slides and handouts of Weeks 1 to 3 that is **not** part of the
+Practice code from the slides and handouts of Weeks 1 to 4 that is **not** part of the
 Dugout package: the early single-file versions of Player and FantasyTeam, and the tea-shop
-warm-ups for errors, JSON, FastAPI, NumPy and pandas. Dugout itself lives in `ali_dugout/`
+warm-ups for errors, JSON, FastAPI, NumPy and pandas. Dugout itself lives in `dugout/`
 at the repo root and does not import anything from here.
 
 Run any script from its own folder:
@@ -71,5 +71,10 @@ Session 7A (Understanding APIs) is slides only, with no code to write.
 | | `deliveries_groupby.py` | S12 slide 6 | **Your turn**: runs per team, per-batter table, most runs conceded (reads `data/deliveries.csv`) |
 
 Session 10 has no stand-alone exercises: everything in it is Dugout work
-(`ali_dugout/points.py`, the API endpoint, and the seven rule decisions in
+(`dugout/points.py`, the API endpoint, and the seven rule decisions in
 `docs/fantasy_rules.md`).
+
+## Week 4
+
+See [week4/README.md](week4/README.md): the Session 13 rule-break record, the Session 14
+three-tests exercise with answers, and the Session 14 prompts.

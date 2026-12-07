@@ -1,10 +1,10 @@
 import json
 import unittest
 
-from ali_dugout.errors import DataLoadError, InvalidTeamError, PlayerNotFoundError
-from ali_dugout.loader import DATA_DIR, load_players, load_team, load_teams_csv, load_teams_json
-from ali_dugout.models import FantasyTeam, Player
-from ali_dugout.rules import broken_rule_names
+from dugout.errors import DataLoadError, InvalidTeamError, PlayerNotFoundError
+from dugout.loader import DATA_DIR, load_players, load_team, load_teams_csv, load_teams_json
+from dugout.models import FantasyTeam, Player
+from dugout.rules import broken_rule_names
 
 PLAYERS = load_players()
 
@@ -113,7 +113,7 @@ class RuleTests(unittest.TestCase):
 
     def test_duplicate_rule_names_the_player(self):
         team = {t.team_name: t for t in load_teams_csv(DATA_DIR / "sample_teams.csv", PLAYERS)}
-        from ali_dugout.rules import check_no_duplicates
+        from dugout.rules import check_no_duplicates
         self.assertEqual(check_no_duplicates(team["Double Booked"]), ["Hunain Shah (P015) is picked 2 times"])
         self.assertEqual(check_no_duplicates(team["Lahore Lions"]), [])
 
@@ -122,7 +122,7 @@ class RuleTests(unittest.TestCase):
         self.assertEqual((mine.team_name, mine.check_rules(), mine.remaining_credits()), ("Ali XI", [], 1.0))
 
     def test_league_ranks_and_filters(self):
-        from ali_dugout.models import League
+        from dugout.models import League
         league = League("Test")
         for team in load_teams_csv(DATA_DIR / "sample_teams.csv", PLAYERS):
             league.add_team(team)

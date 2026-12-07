@@ -2,7 +2,7 @@
 
 Two teams I invented, each breaking a different rule that none of the six course teams in
 `data/bad_teams.json` breaks. Both start from my own XI (Ali XI) and change one thing.
-The replies below were recorded from the running API (`uvicorn ali_dugout.api:app`) with
+The replies below were recorded from the running API (`uvicorn dugout.api:app`) with
 `POST /teams`.
 
 ## 1. Mirror Image: captain and vice-captain are the same player

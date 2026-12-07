@@ -4,10 +4,10 @@ import unittest
 
 import pandas as pd
 
-from ali_dugout import report, season
-from ali_dugout.loader import DATA_DIR, load_players, load_teams
-from ali_dugout.matches import load_season
-from ali_dugout.tally import player_roles
+from dugout import report, season
+from dugout.loader import DATA_DIR, load_players, load_teams
+from dugout.matches import load_season
+from dugout.tally import player_roles
 
 PLAYERS = load_players()
 DELIVERIES = season.add_flags(season.load_deliveries())

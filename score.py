@@ -1,20 +1,24 @@
 """Score your own team with whatever you have written so far.
 
-    python score.py
+    python score.py                                  your team and the class, every released match
+    python score.py data/matches/match_13.json       points for every player in one match (Session 16)
 
-GIVEN TO YOU. Not part of the deliverable. It calls your functions and prints
+GIVEN TO YOU, extended in Week 4 for the final: it now reads every match file in
+data/matches (so match_13 counts as soon as it is dropped in) and takes an optional
+match file to score on its own. Not part of the deliverable. It calls your functions and prints
 what comes back, so that you can watch your own team's season appear as the
 engine comes alive. Early on it will say that functions are missing. That is
 the point: run it again after every two or three.
 """
 
-from ali_dugout.errors import PlayerNotFoundError
-from ali_dugout.loader import load_players, load_team, load_teams
-from ali_dugout.matches import load_match
-from ali_dugout.tally import player_roles
-import ali_dugout.points as points
+from dugout.errors import PlayerNotFoundError
+from dugout.loader import load_players, load_team, load_teams
+import sys
 
-RELEASED = range(1, 13)
+from dugout.matches import load_match, released_match_paths
+from dugout.tally import player_roles
+import dugout.points as points
+
 
 
 def main():
@@ -30,18 +34,23 @@ def main():
         my_team = None
 
     print()
-    season = [load_match(f"data/matches/match_{number:02d}.json") for number in RELEASED]
+    if len(sys.argv) > 1:
+        show_match(sys.argv[1], my_team, roles)
+        return
+
+    paths = released_match_paths()
+    season = [load_match(path) for path in paths]
 
     if my_team is not None:
         print(f"{my_team.team_name}, owned by {my_team.owner}")
         print(f"Captain {my_team.captain.name}, vice-captain {my_team.vice_captain.name}")
         print()
-        show_team(my_team, season, roles)
+        show_team(my_team, season, roles, paths)
 
     show_class(players, season, roles)
 
 
-def show_team(my_team, season, roles):
+def show_team(my_team, season, roles, paths):
     """Print one team's season, match by match, then the last match in detail."""
 
     scored = points.team_season_points(my_team, season, roles)
@@ -51,9 +60,9 @@ def show_team(my_team, season, roles):
         return
 
     print("Match by match:")
-    for number, got in zip(RELEASED, scored["per_match"]):
-        bar = "#" * int(got / 10)
-        print(f"  match {number:2d}  {got:8.1f}  {bar}")
+    for path, got in zip(paths, scored["per_match"]):
+        bar = "#" * max(0, int(got / 10))
+        print(f"  {path.stem:>8}  {got:8.1f}  {bar}")
     print(f"  {'total':>8}  {scored['total']:8.1f}")
     print()
 
@@ -70,6 +79,23 @@ def show_team(my_team, season, roles):
             print(f"  {row['name']:<24} {row['base']:5}  x{row['multiplier']}  "
                   f"= {row['points']:7.1f}{flag}")
         print()
+
+
+def show_match(path, my_team, roles):
+    """Print every player's points in one match, best first, then my team's total in it."""
+
+    match = load_match(path)
+    scored = points.score_match(match, roles)
+    print(f"{path}: points for every player in the match")
+    ranked = sorted(scored.items(), key=lambda item: -item[1]["total"])
+    for name, card in ranked:
+        print(f"  {name:<24} {card['role']:<4}  bat {card['batting']:4}  "
+              f"bowl {card['bowling']:4}  field {card['fielding']:3}  = {card['total']:4}")
+    if my_team is not None:
+        mine = points.team_match_points(my_team, match, roles)
+        print()
+        print(f"{my_team.team_name} in this match: {mine['total']:.1f}")
+    print()
 
 
 def show_class(players, season, roles):

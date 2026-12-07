@@ -5,9 +5,9 @@
 
 import _path  # noqa: F401  (puts the repo on sys.path)
 
-from ali_dugout.errors import PlayerNotFoundError
-from ali_dugout.loader import DATA_DIR, load_players, team_from_row
-from ali_dugout.services import cheapest, most_expensive
+from dugout.errors import PlayerNotFoundError
+from dugout.loader import DATA_DIR, load_players, team_from_row
+from dugout.services import cheapest, most_expensive
 
 
 def main():

@@ -14,3 +14,6 @@ data/team.json
 
 # Teams registered through the API at runtime (never push this)
 data/teams.json
+
+# Test caches (never push these)
+.pytest_cache/

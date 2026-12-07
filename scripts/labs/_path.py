@@ -1,4 +1,4 @@
-"""Lets these scripts import the ali_dugout package when run as python scripts/labs/<file>.py."""
+"""Lets these scripts import the dugout package when run as python scripts/labs/<file>.py."""
 
 import sys
 from pathlib import Path

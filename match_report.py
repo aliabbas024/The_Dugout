@@ -7,8 +7,8 @@
 
 import sys
 
-from ali_dugout.errors import DataLoadError
-from ali_dugout.matches import (
+from dugout.errors import DataLoadError
+from dugout.matches import (
     batter_card,
     innings_runs,
     load_match,

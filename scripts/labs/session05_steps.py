@@ -8,10 +8,10 @@ raises on purpose, so it is caught here and printed instead of stopping the scri
 
 import _path  # noqa: F401
 
-from ali_dugout.errors import DugoutError, InvalidTeamError, PlayerNotFoundError
-from ali_dugout.loader import DATA_DIR, load_players, load_teams, read_team_rows, team_from_row
-from ali_dugout.models import find_player
-from ali_dugout.services import find_player as forgiving_find_player
+from dugout.errors import DugoutError, InvalidTeamError, PlayerNotFoundError
+from dugout.loader import DATA_DIR, load_players, load_teams, read_team_rows, team_from_row
+from dugout.models import find_player
+from dugout.services import find_player as forgiving_find_player
 
 
 def step1():
