@@ -25,7 +25,8 @@ python score.py data/matches/match_13.json
 ```
 
 Say: "Points for every player in the final, from my engine, and my team's total at the
-bottom." Then the league:
+bottom." (Match 13: Faisal Akram tops it with 116; Ali XI scores 147, all from my vice-captain
+Sahibzada Farhan, 98 x 1.5. I finish 4th on 1,558.) Then the league:
 
 ```
 python -m dugout.report
@@ -43,11 +44,11 @@ adopt the other number.
 Say: "It scores every player with the same engine, ranks them by points per credit, and
 walks down the list greedily. It takes each player who still fits the role limits, the
 franchise limit and the budget, until it has eleven. `rule_problems` is empty because the
-league's own `check_rules()` judged it. Over twelve matches it scored 2,734 against my
-1,411. It leaves 15 credits unspent: greedy buys value, not the most points. And it is
+league's own `check_rules()` judged it. Over thirteen matches it scored 3,063 against my
+1,558. It leaves 15 credits unspent: greedy buys value, not the most points. And it is
 picked from the same matches it is scored on, so it is hindsight, not a forecast."
 
-Then `GET /teams/1/suggest`: "1,323 points left on the table."
+Then `GET /teams/1/suggest`: "1,505 points left on the table."
 
 ## Beat 4: the tests (30 s)
 

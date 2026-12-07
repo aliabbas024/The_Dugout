@@ -32,7 +32,7 @@ uvicorn dugout.api:app --reload
 The terminal ends with `Uvicorn running on http://127.0.0.1:8000`. Open
 http://127.0.0.1:8000/docs and you should see the Dugout Fantasy League API with every
 endpoint listed. `GET /health` answers
-`{"status": "ok", "players": 142, "teams": 0, "matches_released": 12, ...}`.
+`{"status": "ok", "players": 142, "teams": 0, "matches_released": 13, ...}`.
 
 Without the server:
 
@@ -79,12 +79,12 @@ GET /teams/1/points
   "team_id": 1,
   "team_name": "Ali XI",
   "owner": "Ali",
-  "matches_played": 12,
-  "total_points": 1411.0,
-  "per_match": [284.0, 66.0, 0.0, 81.0, -2.0, 308.0, 241.5, 0.0, 79.0, 180.5, 100.0, 73.0],
+  "matches_played": 13,
+  "total_points": 1558.0,
+  "per_match": [284.0, 66.0, 0.0, 81.0, -2.0, 308.0, 241.5, 0.0, 79.0, 180.5, 100.0, 73.0, 147.0],
   "players": [
     {"player_id": "P027", "name": "Faheem Ashraf", "played": false, "base": 0, "multiplier": 2.0, "points": 0.0},
-    {"player_id": "P072", "name": "Sahibzada Farhan", "played": true, "base": 48, "multiplier": 1.5, "points": 72.0},
+    {"player_id": "P072", "name": "Sahibzada Farhan", "played": true, "base": 98, "multiplier": 1.5, "points": 147.0},
     "... the other nine picks in the last match"
   ]
 }
@@ -157,19 +157,19 @@ GET /autopick
 ```json
 {
   "method": "greedy by points per credit, under the league rules",
-  "matches_used": 12,
-  "captain": "Hassan Nawaz",
+  "matches_used": 13,
+  "captain": "Sahibzada Farhan",
   "vice_captain": "Hasan Ali",
   "credits_used": 85.0,
   "credits_left": 15.0,
-  "expected_points": 2734.0,
+  "expected_points": 3063.0,
   "rule_problems": [],
   "players": ["... eleven players with their season points and points per credit"]
 }
 ```
 
-`GET /teams/1/suggest` puts it next to my own team: `"your_points": 1411.0,
-"suggested_points": 2734.0, "points_left_on_the_table": 1323.0`.
+`GET /teams/1/suggest` puts it next to my own team: `"your_points": 1558.0,
+"suggested_points": 3063.0, "points_left_on_the_table": 1505.0`.
 
 Two honest limits. Greedy buys value, not the most points it could afford, so it leaves 15
 credits unspent. And it is scored on the same matches it picked from: it says who would have
@@ -183,7 +183,7 @@ Player credits and the class teams come from the course data packs.
 | File | What it is |
 |---|---|
 | `data/players.csv` | this season's pool, 142 players with roles, franchises and credits |
-| `data/matches/match_01..12.json` | this season, the matches released so far (drop `match_13.json` in for the final) |
+| `data/matches/match_01..13.json` | this season, all thirteen matches including the final (match 13). Each file is byte-for-byte the Cricsheet original; match 13 is Cricsheet 1527565, PSL 2026 match 14, Rawalpindiz v Multan Sultans |
 | `data/practice/match_13_practice.json` | an **invented** practice final (made by `scripts/make_practice_match.py`), not the real match 13; nothing reads it unless you pass it to `score.py`. It proved the code and tests work with a 13th match |
 | `data/deliveries.csv` | last season, every ball (7,672 rows), for the report |
 | `data/class_teams.csv`, `data/my_team.csv` | the seven class teams, and mine |
@@ -192,8 +192,11 @@ Player credits and the class teams come from the course data packs.
 
 ## Known gaps
 
-The final (match 13) was not in the Week 4 files I had, so the numbers above cover twelve
-matches. Everything reads whatever is in `data/matches/`, so adding the file is enough.
+The course repo's match 13 was not in the Week 4 files I had, so I took the next match in
+the course's sequence straight from Cricsheet (the course files 1-12 are byte-identical to
+Cricsheet's). If the course releases a different match 13, replace the file: everything
+reads whatever is in `data/matches/`, and the tests that check the published
+after-match-12 numbers load matches 1-12 by name, so they stay green.
 
 ## Project layout
 
