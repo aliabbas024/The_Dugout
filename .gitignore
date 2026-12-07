@@ -17,3 +17,6 @@ data/teams.json
 
 # Test caches (never push these)
 .pytest_cache/
+
+# my portfolio has its own repo (github.com/aliabbas024/portfolio)
+portfolio-react/
